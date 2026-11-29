@@ -15,10 +15,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://github.com/ai-dynamo/dynamo/blob/main/docs/fern/pages/kubernetes/operations/observability.mdx
-stars: 8586
+stars: 8587
 archived: false
-pushed_at: 2026-11-28T09:33:19Z
+pushed_at: 2026-11-29T09:59:03Z
 last_release:
   tag: v1.7.0
   published_at: 2026-11-24T07:08:34Z
-last_checked: 2026-11-28
+last_checked: 2026-11-29

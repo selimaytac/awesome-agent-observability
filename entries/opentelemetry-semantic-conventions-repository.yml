@@ -8,10 +8,10 @@ added: 2026-10-20
 license: Apache-2.0
 body: OpenTelemetry
 version: 1.44.0
-stars: 696
+stars: 697
 archived: false
 pushed_at: 2026-11-27T15:22:52Z
 last_release:
   tag: v1.45.0
   published_at: 2026-11-02T16:11:42Z
-last_checked: 2026-11-28
+last_checked: 2026-11-29
