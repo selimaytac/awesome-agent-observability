@@ -15,10 +15,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://docs.fluentbit.io/manual/data-pipeline/inputs/opentelemetry
-stars: 8216
+stars: 8220
 archived: false
-pushed_at: 2026-11-29T04:35:56Z
+pushed_at: 2026-11-30T09:08:34Z
 last_release:
   tag: v5.2.1
   published_at: 2026-11-25T02:19:15Z
-last_checked: 2026-11-29
+last_checked: 2026-11-30

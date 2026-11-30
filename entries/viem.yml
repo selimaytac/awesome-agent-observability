@@ -13,10 +13,10 @@ languages:
   - typescript
 chains:
   - evm
-stars: 3634
+stars: 3635
 archived: false
-pushed_at: 2026-11-28T16:56:27Z
+pushed_at: 2026-11-29T23:16:17Z
 last_release:
   tag: viem@2.58.8
   published_at: 2026-11-26T23:49:26Z
-last_checked: 2026-11-29
+last_checked: 2026-11-30

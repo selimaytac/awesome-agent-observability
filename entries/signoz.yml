@@ -16,10 +16,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://signoz.io/docs/llm/opentelemetry-openai-monitoring/
-stars: 32753
+stars: 32764
 archived: false
-pushed_at: 2026-11-28T06:44:09Z
+pushed_at: 2026-11-30T13:41:50Z
 last_release:
   tag: v0.152.0
   published_at: 2026-11-26T09:28:27Z
-last_checked: 2026-11-29
+last_checked: 2026-11-30

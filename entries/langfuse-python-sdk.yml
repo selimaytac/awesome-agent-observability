@@ -14,10 +14,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/langfuse/langfuse-python
-stars: 520
+stars: 521
 archived: false
-pushed_at: 2026-11-27T13:42:37Z
+pushed_at: 2026-11-30T11:01:50Z
 last_release:
   tag: v5.2.0
   published_at: 2026-11-05T09:53:54Z
-last_checked: 2026-11-29
+last_checked: 2026-11-30
