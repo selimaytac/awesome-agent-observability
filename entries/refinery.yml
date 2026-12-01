@@ -12,8 +12,8 @@ languages:
   - go
 stars: 411
 archived: false
-pushed_at: 2026-11-25T15:46:30Z
+pushed_at: 2026-12-01T11:26:35Z
 last_release:
   tag: v3.5.1
   published_at: 2026-11-23T19:21:58Z
-last_checked: 2026-11-30
+last_checked: 2026-12-01

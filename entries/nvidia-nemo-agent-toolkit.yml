@@ -16,10 +16,10 @@ otlp:
 otel_evidence: https://docs.nvidia.com/nemo/agent-toolkit/latest/
 telemetry: otel
 telemetry_docs: https://docs.nvidia.com/nemo/agent-toolkit/latest/
-stars: 2717
+stars: 2721
 archived: false
-pushed_at: 2026-11-25T20:55:08Z
+pushed_at: 2026-12-01T20:37:49Z
 last_release:
   tag: v1.9.0
   published_at: 2026-09-10T22:12:09Z
-last_checked: 2026-11-30
+last_checked: 2026-12-01

@@ -11,10 +11,10 @@ otlp:
   - ingest
   - export
 otel_evidence: https://github.com/Dynatrace/dynatrace-otel-collector
-stars: 45
+stars: 46
 archived: false
-pushed_at: 2026-11-30T09:37:30Z
+pushed_at: 2026-12-01T16:36:54Z
 last_release:
   tag: v0.61.0
   published_at: 2026-11-16T10:40:28Z
-last_checked: 2026-11-30
+last_checked: 2026-12-01
