@@ -10,10 +10,10 @@ languages:
   - python
 telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/python/langchain/observability
-stars: 150252
+stars: 150318
 archived: false
-pushed_at: 2026-12-01T21:09:35Z
+pushed_at: 2026-12-03T01:56:00Z
 last_release:
   tag: langchain-core==1.8.5
   published_at: 2026-11-25T21:52:39Z
-last_checked: 2026-12-01
+last_checked: 2026-12-03

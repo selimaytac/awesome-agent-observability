@@ -14,10 +14,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/langfuse/langfuse-js
-stars: 180
+stars: 181
 archived: false
-pushed_at: 2026-12-01T14:07:52Z
+pushed_at: 2026-12-02T15:20:12Z
 last_release:
-  tag: v6.1.1
-  published_at: 2026-11-02T09:56:53Z
-last_checked: 2026-12-01
+  tag: v6.2.0
+  published_at: 2026-12-02T09:08:37Z
+last_checked: 2026-12-03

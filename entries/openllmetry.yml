@@ -16,8 +16,8 @@ otlp:
 otel_evidence: https://github.com/traceloop/openllmetry
 stars: 7564
 archived: false
-pushed_at: 2026-12-01T20:46:28Z
+pushed_at: 2026-12-02T13:16:25Z
 last_release:
   tag: 0.63.1
   published_at: 2026-11-16T19:09:47Z
-last_checked: 2026-12-01
+last_checked: 2026-12-03

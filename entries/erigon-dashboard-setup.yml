@@ -12,10 +12,10 @@ tags:
   - metrics
 chains:
   - ethereum
-stars: 3628
+stars: 3630
 archived: false
-pushed_at: 2026-12-01T21:08:37Z
+pushed_at: 2026-12-03T02:23:20Z
 last_release:
-  tag: v3.8.2
-  published_at: 2026-11-19T13:33:00Z
-last_checked: 2026-12-01
+  tag: v3.8.3
+  published_at: 2026-12-02T14:32:42Z
+last_checked: 2026-12-03

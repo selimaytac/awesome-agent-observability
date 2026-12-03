@@ -8,10 +8,10 @@ added: 2026-10-20
 tags:
   - mcp
 license: Apache-2.0
-stars: 10146
+stars: 10168
 archived: false
-pushed_at: 2026-12-01T21:07:31Z
+pushed_at: 2026-12-03T01:47:37Z
 last_release:
-  tag: helm-chart-v2.1.51
-  published_at: 2026-12-01T18:00:20Z
-last_checked: 2026-12-01
+  tag: ent-v2.8.0-base
+  published_at: 2026-12-02T22:28:52Z
+last_checked: 2026-12-03
