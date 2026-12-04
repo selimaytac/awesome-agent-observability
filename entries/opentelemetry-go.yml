@@ -13,10 +13,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-go
-stars: 6623
+stars: 6624
 archived: false
-pushed_at: 2026-12-02T22:28:31Z
+pushed_at: 2026-12-03T22:06:15Z
 last_release:
-  tag: v1.47.0
-  published_at: 2026-10-02T08:18:45Z
-last_checked: 2026-12-03
+  tag: v1.48.0
+  published_at: 2026-12-03T22:11:01Z
+last_checked: 2026-12-04

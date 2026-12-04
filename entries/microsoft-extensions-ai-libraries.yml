@@ -14,10 +14,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai
-stars: 3285
+stars: 3286
 archived: false
-pushed_at: 2026-12-02T18:25:23Z
+pushed_at: 2026-12-04T01:23:56Z
 last_release:
   tag: v11.0.1
   published_at: 2026-11-21T04:25:26Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

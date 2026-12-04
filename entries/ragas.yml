@@ -13,10 +13,10 @@ languages:
   - python
 otlp: unknown
 conventions: unknown
-stars: 16509
+stars: 16533
 archived: false
 pushed_at: 2026-11-14T03:06:20Z
 last_release:
   tag: v0.4.4
   published_at: 2026-11-14T03:06:20Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

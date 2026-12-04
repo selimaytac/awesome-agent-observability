@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://docs.ag2.ai/latest/docs/user-guide/tracing/opentelemetry/
 telemetry: otel
 telemetry_docs: https://docs.ag2.ai/latest/docs/user-guide/tracing/opentelemetry/
-stars: 5101
+stars: 5106
 archived: false
-pushed_at: 2026-12-02T04:42:07Z
+pushed_at: 2026-12-03T20:53:20Z
 last_release:
   tag: v1.4.0
   published_at: 2026-11-29T16:38:27Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

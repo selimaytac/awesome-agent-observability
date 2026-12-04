@@ -13,10 +13,10 @@ license: Apache-2.0
 otlp:
   - export
 otel_evidence: https://agentgateway.dev/docs/standalone/latest/observability/
-stars: 6605
+stars: 6633
 archived: false
-pushed_at: 2026-12-03T00:02:29Z
+pushed_at: 2026-12-04T00:54:59Z
 last_release:
   tag: v1.8.1
   published_at: 2026-12-01T16:30:21Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

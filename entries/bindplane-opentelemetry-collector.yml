@@ -19,8 +19,8 @@ conventions: []
 otel_evidence: https://github.com/observIQ/bindplane-otel-collector
 stars: 204
 archived: false
-pushed_at: 2026-12-02T15:11:03Z
+pushed_at: 2026-12-03T04:15:55Z
 last_release:
   tag: v1.114.1
   published_at: 2026-12-02T15:58:30Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

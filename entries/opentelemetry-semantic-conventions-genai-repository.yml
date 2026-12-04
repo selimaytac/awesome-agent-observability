@@ -7,10 +7,10 @@ category: standards
 added: 2026-10-20
 body: OpenTelemetry
 version: development
-stars: 581
+stars: 585
 archived: false
-pushed_at: 2026-12-02T18:27:30Z
+pushed_at: 2026-12-04T04:11:55Z
 last_release:
   tag: v0.1.0
   published_at: 2026-11-21T00:29:01Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

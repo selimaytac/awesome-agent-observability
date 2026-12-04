@@ -14,8 +14,8 @@ otlp:
 otel_evidence: https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation
 stars: 648
 archived: false
-pushed_at: 2026-12-03T00:30:57Z
+pushed_at: 2026-12-04T01:39:17Z
 last_release:
   tag: v1.0.0
   published_at: 2026-10-30T17:50:30Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

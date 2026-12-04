@@ -18,8 +18,8 @@ otlp:
 otel_evidence: https://aws-otel.github.io/docs/introduction/
 stars: 757
 archived: false
-pushed_at: 2026-12-02T13:24:07Z
+pushed_at: 2026-12-03T16:11:20Z
 last_release:
   tag: v0.51.0
   published_at: 2026-10-29T15:54:10Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

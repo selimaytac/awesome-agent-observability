@@ -19,8 +19,8 @@ telemetry: external
 telemetry_docs: https://framework.beeai.dev/modules/observability
 stars: 3461
 archived: false
-pushed_at: 2026-11-27T14:49:09Z
+pushed_at: 2026-12-03T17:37:52Z
 last_release:
   tag: typescript_v0.1.32
   published_at: 2026-11-02T18:31:22Z
-last_checked: 2026-12-03
+last_checked: 2026-12-04

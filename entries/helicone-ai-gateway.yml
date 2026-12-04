@@ -10,8 +10,8 @@ hosting: both
 otlp:
   - export
 otel_evidence: https://github.com/Helicone/ai-gateway
-stars: 649
+stars: 650
 archived: false
 pushed_at: 2025-11-21T01:25:55Z
 last_release: null
-last_checked: 2026-12-03
+last_checked: 2026-12-04
