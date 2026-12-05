@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/open-telemetry/opentelemetry-js-contrib
 stars: 949
 archived: false
-pushed_at: 2026-12-04T04:20:17Z
+pushed_at: 2026-12-05T01:20:42Z
 last_release:
   tag: instrumentation-browser-navigation-v0.20.1
   published_at: 2026-12-03T15:55:58Z
-last_checked: 2026-12-04
+last_checked: 2026-12-05

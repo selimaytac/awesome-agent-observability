@@ -18,8 +18,8 @@ conventions:
 otel_evidence: https://github.com/aws-observability/aws-otel-python-instrumentation
 stars: 14
 archived: false
-pushed_at: 2026-12-02T07:06:09Z
+pushed_at: 2026-12-05T03:26:00Z
 last_release:
   tag: v0.24.0
   published_at: 2026-11-21T20:03:12Z
-last_checked: 2026-12-04
+last_checked: 2026-12-05

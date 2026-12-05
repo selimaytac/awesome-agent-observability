@@ -13,10 +13,10 @@ hosting: self-hosted
 otlp:
   - ingest
 otel_evidence: https://github.com/jaegertracing/jaeger
-stars: 23487
+stars: 23484
 archived: false
-pushed_at: 2026-12-02T05:44:03Z
+pushed_at: 2026-12-04T20:56:07Z
 last_release:
   tag: v2.23.0
   published_at: 2026-11-05T06:31:29Z
-last_checked: 2026-12-04
+last_checked: 2026-12-05

@@ -17,8 +17,8 @@ conventions:
 otel_evidence: https://theagentrouter.ai/docs/capabilities/observability/
 stars: 2483
 archived: false
-pushed_at: 2026-12-03T22:05:49Z
+pushed_at: 2026-12-04T13:47:05Z
 last_release:
   tag: v1.3.0
   published_at: 2026-11-18T18:44:18Z
-last_checked: 2026-12-04
+last_checked: 2026-12-05

@@ -16,10 +16,10 @@ otlp:
   - ingest
   - export
 otel_evidence: https://aws-otel.github.io/docs/introduction/
-stars: 757
+stars: 758
 archived: false
-pushed_at: 2026-12-03T16:11:20Z
+pushed_at: 2026-12-04T18:32:35Z
 last_release:
   tag: v0.51.0
   published_at: 2026-10-29T15:54:10Z
-last_checked: 2026-12-04
+last_checked: 2026-12-05

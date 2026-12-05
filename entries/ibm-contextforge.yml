@@ -16,10 +16,10 @@ hosting: self-hosted
 otlp:
   - export
 otel_evidence: https://ibm.github.io/mcp-context-forge/manage/observability/
-stars: 4942
+stars: 4947
 archived: false
-pushed_at: 2026-12-03T19:14:07Z
+pushed_at: 2026-12-04T17:42:56Z
 last_release:
   tag: v1.1.2
   published_at: 2026-11-25T09:38:04Z
-last_checked: 2026-12-04
+last_checked: 2026-12-05
