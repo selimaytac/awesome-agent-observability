@@ -14,10 +14,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://github.com/a2aproject/a2a-java/blob/main/docs/content/dev/extra/opentelemetry.md
-stars: 522
+stars: 523
 archived: false
 pushed_at: 2026-12-04T14:46:22Z
 last_release:
   tag: v1.5.1.Final
   published_at: 2026-11-09T14:35:32Z
-last_checked: 2026-12-05
+last_checked: 2026-12-06

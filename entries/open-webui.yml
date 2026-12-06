@@ -19,10 +19,10 @@ conventions: []
 otel_evidence: https://docs.openwebui.com/reference/monitoring/otel/
 telemetry: otel
 telemetry_docs: https://docs.openwebui.com/reference/monitoring/otel/
-stars: 160277
+stars: 160349
 archived: false
-pushed_at: 2026-12-05T05:14:34Z
+pushed_at: 2026-12-06T09:06:18Z
 last_release:
   tag: v0.13.5
   published_at: 2026-11-25T09:37:55Z
-last_checked: 2026-12-05
+last_checked: 2026-12-06

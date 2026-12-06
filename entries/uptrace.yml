@@ -11,10 +11,10 @@ hosting: self-hosted
 otlp:
   - ingest
 otel_evidence: https://github.com/uptrace/uptrace
-stars: 4319
+stars: 4320
 archived: false
 pushed_at: 2026-12-02T14:15:38Z
 last_release:
   tag: v2.2.0-rc.1
   published_at: 2026-12-02T14:15:38Z
-last_checked: 2026-12-05
+last_checked: 2026-12-06

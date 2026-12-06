@@ -10,10 +10,10 @@ docs_url: https://docs.vllm.ai/en/latest/usage/metrics/
 tags:
   - metrics
 license: Apache-2.0
-stars: 98246
+stars: 98304
 archived: false
-pushed_at: 2026-12-05T11:54:48Z
+pushed_at: 2026-12-06T11:26:09Z
 last_release:
   tag: v0.34.0
   published_at: 2026-11-16T23:22:00Z
-last_checked: 2026-12-05
+last_checked: 2026-12-06

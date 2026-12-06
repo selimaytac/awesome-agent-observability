@@ -16,10 +16,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://vector.dev/docs/reference/configuration/sources/opentelemetry/
-stars: 23070
+stars: 23094
 archived: false
 pushed_at: 2026-12-04T22:58:34Z
 last_release:
   tag: v0.63.0
   published_at: 2026-11-30T18:22:23Z
-last_checked: 2026-12-05
+last_checked: 2026-12-06
