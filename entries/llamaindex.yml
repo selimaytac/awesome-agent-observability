@@ -10,10 +10,10 @@ languages:
   - python
 telemetry: own
 telemetry_docs: https://developers.llamaindex.ai/python/framework/module_guides/observability/
-stars: 53156
+stars: 53177
 archived: false
-pushed_at: 2026-12-06T11:17:40Z
+pushed_at: 2026-12-06T22:00:18Z
 last_release:
   tag: v0.14.26
   published_at: 2026-11-13T22:38:15Z
-last_checked: 2026-12-06
+last_checked: 2026-12-07

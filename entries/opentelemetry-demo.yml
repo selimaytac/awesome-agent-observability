@@ -10,10 +10,10 @@ license: Apache-2.0
 otlp:
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-demo
-stars: 3487
+stars: 3489
 archived: false
-pushed_at: 2026-12-04T21:48:01Z
+pushed_at: 2026-12-07T13:22:10Z
 last_release:
   tag: 3.1.0
   published_at: 2026-09-18T18:03:28Z
-last_checked: 2026-12-06
+last_checked: 2026-12-07

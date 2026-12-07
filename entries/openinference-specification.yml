@@ -14,10 +14,10 @@ conventions:
   - openinference
 otel_evidence: https://arize-ai.github.io/openinference/spec/
 body: Arize AI
-stars: 1354
+stars: 1359
 archived: false
-pushed_at: 2026-12-06T09:52:00Z
+pushed_at: 2026-12-07T03:07:13Z
 last_release:
   tag: "@arizeai/openinference-instrumentation-beeai@1.6.9"
   published_at: 2026-12-03T16:52:24Z
-last_checked: 2026-12-06
+last_checked: 2026-12-07

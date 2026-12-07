@@ -7,10 +7,10 @@ category: gateways
 added: 2026-10-20
 license: Apache-2.0
 hosting: self-hosted
-stars: 3194
+stars: 3197
 archived: false
-pushed_at: 2026-12-06T07:54:18Z
+pushed_at: 2026-12-07T08:59:13Z
 last_release:
   tag: v1.10.0
   published_at: 2026-11-06T11:48:01Z
-last_checked: 2026-12-06
+last_checked: 2026-12-07

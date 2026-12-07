@@ -16,10 +16,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://langwatch.ai/docs/integration/opentelemetry/guide
-stars: 5066
+stars: 5072
 archived: false
-pushed_at: 2026-12-06T11:43:03Z
+pushed_at: 2026-12-07T13:32:24Z
 last_release:
-  tag: clickhouse-serverless@v0.5.1
-  published_at: 2026-12-06T11:06:07Z
-last_checked: 2026-12-06
+  tag: v3.32.0
+  published_at: 2026-12-07T10:54:42Z
+last_checked: 2026-12-07

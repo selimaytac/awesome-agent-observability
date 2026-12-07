@@ -14,10 +14,10 @@ agent_types:
   - commerce
 license: Apache-2.0
 body: Universal-Commerce-Protocol organization
-stars: 3542
+stars: 3540
 archived: false
-pushed_at: 2026-12-05T17:17:48Z
+pushed_at: 2026-12-07T11:20:02Z
 last_release:
   tag: v2026-08-25
   published_at: 2026-08-25T13:53:03Z
-last_checked: 2026-12-06
+last_checked: 2026-12-07
