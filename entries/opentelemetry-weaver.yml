@@ -12,8 +12,8 @@ languages:
   - rust
 stars: 549
 archived: false
-pushed_at: 2026-12-07T11:54:08Z
+pushed_at: 2026-12-08T03:03:56Z
 last_release:
   tag: v0.29.0
   published_at: 2026-12-03T16:30:03Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

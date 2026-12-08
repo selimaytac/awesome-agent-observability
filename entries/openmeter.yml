@@ -11,10 +11,10 @@ license: Apache-2.0
 hosting: both
 languages:
   - go
-stars: 2490
+stars: 2491
 archived: false
-pushed_at: 2026-12-07T13:27:43Z
+pushed_at: 2026-12-08T13:02:38Z
 last_release:
   tag: v1.0.0-beta.241
   published_at: 2026-11-29T20:28:14Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

@@ -16,10 +16,10 @@ otlp:
 otel_evidence: https://mastra.ai/docs/observability/tracing/overview
 telemetry: own
 telemetry_docs: https://mastra.ai/docs/observability/tracing/overview
-stars: 30058
+stars: 30085
 archived: false
-pushed_at: 2026-12-07T13:33:06Z
+pushed_at: 2026-12-08T14:24:02Z
 last_release:
   tag: "@mastra/core@1.87.0"
   published_at: 2026-12-03T01:00:05Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

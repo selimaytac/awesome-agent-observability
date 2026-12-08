@@ -14,10 +14,10 @@ languages:
   - python
 otlp: unknown
 otel_evidence: https://docs.confident-ai.com/
-stars: 19944
+stars: 19989
 archived: false
 pushed_at: 2026-12-04T21:34:49Z
 last_release:
   tag: python-v4.2.4
   published_at: 2026-09-22T16:36:00Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

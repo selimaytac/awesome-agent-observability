@@ -15,8 +15,8 @@ conventions:
 otel_evidence: https://github.com/open-telemetry/opentelemetry-python-genai
 stars: 57
 archived: false
-pushed_at: 2026-12-07T05:31:35Z
+pushed_at: 2026-12-08T06:41:16Z
 last_release:
   tag: opentelemetry-instrumentation-genai-langchain==1.3b0
   published_at: 2026-10-23T19:15:30Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

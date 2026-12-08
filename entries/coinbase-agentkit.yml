@@ -17,8 +17,8 @@ languages:
 chains:
   - evm
   - solana
-stars: 1365
+stars: 1367
 archived: false
-pushed_at: 2026-12-04T12:20:42Z
+pushed_at: 2026-12-07T21:13:50Z
 last_release: null
-last_checked: 2026-12-07
+last_checked: 2026-12-08

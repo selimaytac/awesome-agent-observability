@@ -19,10 +19,10 @@ conventions: []
 otel_evidence: https://docs.pipecat.ai/api-reference/server/utilities/opentelemetry
 telemetry: otel
 telemetry_docs: https://docs.pipecat.ai/api-reference/server/utilities/opentelemetry
-stars: 17645
+stars: 17662
 archived: false
-pushed_at: 2026-12-07T12:53:01Z
+pushed_at: 2026-12-08T14:00:16Z
 last_release:
   tag: v1.18.0
   published_at: 2026-12-05T06:26:55Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

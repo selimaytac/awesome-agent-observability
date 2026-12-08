@@ -11,10 +11,10 @@ tags:
   - metrics
   - logs
 license: Apache-2.0
-stars: 6300
+stars: 6305
 archived: false
-pushed_at: 2026-12-07T13:28:22Z
+pushed_at: 2026-12-08T03:37:35Z
 last_release:
   tag: v0.21.0
   published_at: 2026-09-25T17:04:20Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

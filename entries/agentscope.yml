@@ -13,10 +13,10 @@ otlp:
 otel_evidence: https://doc.agentscope.io/tutorial/task_tracing.html
 telemetry: otel
 telemetry_docs: https://doc.agentscope.io/tutorial/task_tracing.html
-stars: 37278
+stars: 37312
 archived: false
-pushed_at: 2026-12-07T13:00:52Z
+pushed_at: 2026-12-08T09:49:47Z
 last_release:
-  tag: v2.0.12
-  published_at: 2026-11-16T07:00:31Z
-last_checked: 2026-12-07
+  tag: v2.0.13
+  published_at: 2026-12-08T03:49:20Z
+last_checked: 2026-12-08

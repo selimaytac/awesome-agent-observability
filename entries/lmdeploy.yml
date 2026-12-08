@@ -12,10 +12,10 @@ tags:
 license: Apache-2.0
 languages:
   - python
-stars: 8169
+stars: 8170
 archived: false
-pushed_at: 2026-12-07T12:26:53Z
+pushed_at: 2026-12-08T09:09:35Z
 last_release:
   tag: v0.18.0
   published_at: 2026-09-28T07:04:58Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08

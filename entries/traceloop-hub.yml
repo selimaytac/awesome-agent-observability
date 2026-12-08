@@ -13,8 +13,8 @@ otlp:
 otel_evidence: https://github.com/traceloop/hub
 stars: 236
 archived: false
-pushed_at: 2026-12-07T12:32:47Z
+pushed_at: 2026-12-07T13:35:43Z
 last_release:
   tag: 0.10.1
   published_at: 2026-07-15T11:46:36Z
-last_checked: 2026-12-07
+last_checked: 2026-12-08
