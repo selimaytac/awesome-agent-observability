@@ -13,10 +13,10 @@ languages:
   - java
 telemetry: unknown
 telemetry_docs: https://docs.embabel.com/
-stars: 4581
+stars: 4583
 archived: false
-pushed_at: 2026-12-08T10:45:34Z
+pushed_at: 2026-12-09T12:57:08Z
 last_release:
   tag: v1.5.5
   published_at: 2026-12-06T20:50:02Z
-last_checked: 2026-12-08
+last_checked: 2026-12-09

@@ -15,10 +15,10 @@ otlp:
 otel_evidence: https://genkit.dev/docs/js/observability/advanced-configuration/
 telemetry: otel
 telemetry_docs: https://genkit.dev/docs/js/observability/advanced-configuration/
-stars: 6713
+stars: 6714
 archived: false
-pushed_at: 2026-12-08T13:57:33Z
+pushed_at: 2026-12-09T16:34:05Z
 last_release:
-  tag: genkit-cli@1.46.0
-  published_at: 2026-11-30T22:15:27Z
-last_checked: 2026-12-08
+  tag: genkit@1.45.0
+  published_at: 2026-12-08T18:46:56Z
+last_checked: 2026-12-09

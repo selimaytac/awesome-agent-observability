@@ -17,10 +17,10 @@ otlp:
 conventions:
   - openinference
 otel_evidence: https://github.com/Arize-ai/openinference
-stars: 1360
+stars: 1361
 archived: false
-pushed_at: 2026-12-08T09:42:55Z
+pushed_at: 2026-12-09T15:57:26Z
 last_release:
   tag: "@arizeai/openinference-instrumentation-anthropic@1.0.8"
   published_at: 2026-12-08T09:41:29Z
-last_checked: 2026-12-08
+last_checked: 2026-12-09

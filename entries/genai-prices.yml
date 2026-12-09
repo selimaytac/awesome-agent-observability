@@ -13,8 +13,8 @@ languages:
   - typescript
 stars: 432
 archived: false
-pushed_at: 2026-12-08T03:32:17Z
+pushed_at: 2026-12-09T07:34:10Z
 last_release:
   tag: v0.3.0
   published_at: 2026-12-04T10:11:54Z
-last_checked: 2026-12-08
+last_checked: 2026-12-09

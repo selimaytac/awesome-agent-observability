@@ -15,10 +15,10 @@ otlp:
 otel_evidence: https://github.com/temporalio/sdk-typescript
 telemetry: otel
 telemetry_docs: https://github.com/temporalio/sdk-typescript
-stars: 957
+stars: 958
 archived: false
-pushed_at: 2026-12-08T14:08:16Z
+pushed_at: 2026-12-09T06:10:00Z
 last_release:
-  tag: v1.27.0
-  published_at: 2026-11-25T08:19:37Z
-last_checked: 2026-12-08
+  tag: v1.28.0
+  published_at: 2026-12-09T06:10:01Z
+last_checked: 2026-12-09

@@ -18,8 +18,8 @@ otlp:
 otel_evidence: https://langwatch.ai/docs/integration/opentelemetry/guide
 stars: 5072
 archived: false
-pushed_at: 2026-12-08T14:27:02Z
+pushed_at: 2026-12-09T16:48:40Z
 last_release:
-  tag: typescript-sdk@v3.1.0
-  published_at: 2026-12-07T20:50:08Z
-last_checked: 2026-12-08
+  tag: ksuid-python@v1.1.1
+  published_at: 2026-12-09T16:29:10Z
+last_checked: 2026-12-09
