@@ -11,10 +11,10 @@ tags:
 license: Apache-2.0
 chains:
   - evm
-stars: 10803
+stars: 10800
 archived: false
-pushed_at: 2026-12-09T16:13:43Z
+pushed_at: 2026-12-10T16:58:04Z
 last_release:
   tag: v1.10.1
   published_at: 2026-11-26T20:19:09Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10

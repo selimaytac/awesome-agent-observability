@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/open-telemetry/opentelemetry-python-contrib
 stars: 1135
 archived: false
-pushed_at: 2026-12-04T21:32:23Z
+pushed_at: 2026-12-10T16:33:37Z
 last_release:
   tag: v0.67b1
   published_at: 2026-12-04T21:32:23Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10

@@ -18,8 +18,8 @@ telemetry: otel
 telemetry_docs: https://docs.temporal.io/develop/python/platform/observability
 stars: 1267
 archived: false
-pushed_at: 2026-12-09T07:49:09Z
+pushed_at: 2026-12-10T17:34:56Z
 last_release:
   tag: 1.38.0
   published_at: 2026-12-09T00:36:45Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10

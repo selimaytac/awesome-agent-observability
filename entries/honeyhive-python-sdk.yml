@@ -16,8 +16,8 @@ conventions:
 otel_evidence: https://github.com/honeyhiveai/python-sdk
 stars: 3
 archived: false
-pushed_at: 2026-12-04T00:50:36Z
+pushed_at: 2026-12-10T00:16:16Z
 last_release:
   tag: v1.11.0
   published_at: 2026-12-04T00:53:19Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10

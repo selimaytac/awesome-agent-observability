@@ -10,10 +10,10 @@ languages:
   - typescript
 telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/javascript/langchain/observability
-stars: 18394
+stars: 18395
 archived: false
-pushed_at: 2026-12-09T15:49:08Z
+pushed_at: 2026-12-10T16:59:14Z
 last_release:
-  tag: "@langchain/neo4j@0.1.36"
-  published_at: 2026-12-08T16:59:35Z
-last_checked: 2026-12-09
+  tag: "@langchain/neo4j@0.1.37"
+  published_at: 2026-12-09T20:15:45Z
+last_checked: 2026-12-10

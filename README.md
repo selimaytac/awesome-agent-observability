@@ -2,7 +2,7 @@
 
 > A neutral list of resources for observing AI agents in development and production: standards, instrumentation, frameworks, platforms, gateways, evaluation, cost, safety signals, and on-chain agents and payments, with an OpenTelemetry focus.
 
-The list covers every kind of agent, from coding and customer support agents to enterprise workflows, research and agents that make payments, and every place they run, from cloud providers and enterprise vendors to open source projects. It holds 440 entries.
+The list covers every kind of agent, from coding and customer support agents to enterprise workflows, research and agents that make payments, and every place they run, from cloud providers and enterprise vendors to open source projects. It holds 439 entries.
 
 Open source and commercial entries are listed side by side, in alphabetical order inside each section, never by preference or payment. There is no sponsored placement. Inclusion says nothing about quality, and the list takes no side between competing projects. Disclosure: the maintainer of this list also builds [hashspan](https://github.com/selimaytac/hashspan), which is listed under On-chain agents and payments like any other entry, and reported some of the issues listed under Findings. Entries submitted by people who work on the project carry a `vendor_affiliation` field in their data file.
 
@@ -186,7 +186,6 @@ Frameworks for building agents, with a note on how each one emits telemetry.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Data and agent framework with its own instrumentation module and integrations that include OpenTelemetry. ([Telemetry](https://developers.llamaindex.ai/python/framework/module_guides/observability/)) `OSS`
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript agent framework with its own tracing and exporters for Langfuse, Datadog and OpenTelemetry-compatible platforms. ([Telemetry](https://mastra.ai/docs/observability/tracing/overview)) `OTel` `OSS` `Open-core`
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft framework for building agents in .NET and Python that emits traces, logs and metrics per the OpenTelemetry GenAI conventions. ([Telemetry](https://learn.microsoft.com/en-us/agent-framework/user-guide/agents/agent-observability)) `OTel` `GenAI semconv` `OSS`
-- [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) - Open source library for connecting and profiling teams of agents, with OpenTelemetry-based observability. ([Docs](https://docs.nvidia.com/nemo/agent-toolkit/latest/)) `OTel` `OSS`
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted chat interface for language models with documented OpenTelemetry trace and metric export over OTLP. ([Docs](https://docs.openwebui.com/reference/monitoring/otel/)) `OTel` `Source-available` `Self-hosted`
 - [OpenAI Agents SDK for JavaScript](https://github.com/openai/openai-agents-js) - OpenAI agent SDK for TypeScript with built-in tracing in its own trace format and processors for other destinations. ([Telemetry](https://openai.github.io/openai-agents-js/guides/tracing/)) `OSS`
 - [OpenAI Agents SDK for Python](https://github.com/openai/openai-agents-python) - OpenAI agent SDK; tracing uses its own trace format, with processors that can export elsewhere. ([Telemetry](https://openai.github.io/openai-agents-python/tracing/)) `OSS`
@@ -724,6 +723,7 @@ Other curated lists that cover parts of this topic.
 <summary>Entries kept for reference: archived upstream, superseded, or historical.</summary>
 
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft multi-agent framework whose tracing is built on OpenTelemetry and follows its semantic conventions for agents and tools. ([Telemetry](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tracing.html)) `OTel` `GenAI semconv` `OSS` Archived upstream.
+- [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) - Open source library for connecting and profiling teams of agents, with OpenTelemetry-based observability. ([Docs](https://docs.nvidia.com/nemo/agent-toolkit/latest/)) `OTel` `OSS` Archived upstream.
 - [OpenTelemetry contrib Vertex AI instrumentation for Python](https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation-genai/opentelemetry-instrumentation-vertexai) - Deprecated OpenTelemetry instrumentation package for the Vertex AI client library in Python. `OSS` Kept because: Deprecated in the GenAI package migration of opentelemetry-python-contrib, with no replacement package planned (README, 2026-10-20).
 
 </details>

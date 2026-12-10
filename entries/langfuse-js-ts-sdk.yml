@@ -16,8 +16,8 @@ otlp:
 otel_evidence: https://github.com/langfuse/langfuse-js
 stars: 183
 archived: false
-pushed_at: 2026-12-08T13:39:44Z
+pushed_at: 2026-12-10T11:08:46Z
 last_release:
   tag: v6.2.0
   published_at: 2026-12-02T09:08:37Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10

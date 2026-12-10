@@ -15,10 +15,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/pydantic/logfire
-stars: 4583
+stars: 4584
 archived: false
-pushed_at: 2026-12-07T16:59:39Z
+pushed_at: 2026-12-10T18:14:20Z
 last_release:
   tag: v6.2.0
   published_at: 2026-12-05T18:16:56Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10

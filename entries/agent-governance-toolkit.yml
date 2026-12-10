@@ -18,10 +18,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://docs.openlit.io/latest/sdk/integrations/agent-governance-toolkit
-stars: 6660
+stars: 6664
 archived: false
-pushed_at: 2026-12-08T16:30:10Z
+pushed_at: 2026-12-10T16:30:20Z
 last_release:
   tag: v4.1.0
   published_at: 2026-06-09T23:11:52Z
-last_checked: 2026-12-09
+last_checked: 2026-12-10
