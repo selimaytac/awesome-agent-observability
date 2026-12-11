@@ -16,8 +16,8 @@ otlp: unknown
 otel_evidence: https://www.trulens.org/
 stars: 3719
 archived: false
-pushed_at: 2026-12-10T17:12:43Z
+pushed_at: 2026-12-10T20:02:49Z
 last_release:
   tag: trulens-2.17.0
   published_at: 2026-12-04T15:36:45Z
-last_checked: 2026-12-10
+last_checked: 2026-12-11

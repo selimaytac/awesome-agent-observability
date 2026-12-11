@@ -16,10 +16,10 @@ otlp:
 otel_evidence: https://docs.livekit.io/testing/observability/tracing/
 telemetry: otel
 telemetry_docs: https://docs.livekit.io/testing/observability/tracing/
-stars: 15549
+stars: 15565
 archived: false
-pushed_at: 2026-12-10T18:14:28Z
+pushed_at: 2026-12-11T17:48:23Z
 last_release:
-  tag: livekit-agents@1.9.1
-  published_at: 2026-12-02T18:37:13Z
-last_checked: 2026-12-10
+  tag: livekit-agents@1.9.2
+  published_at: 2026-12-10T19:21:57Z
+last_checked: 2026-12-11

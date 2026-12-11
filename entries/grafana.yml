@@ -10,10 +10,10 @@ tags:
   - metrics
 license: AGPL-3.0
 hosting: both
-stars: 78578
+stars: 78601
 archived: false
-pushed_at: 2026-12-10T18:18:31Z
+pushed_at: 2026-12-11T19:38:20Z
 last_release:
   tag: v13.4.0
   published_at: 2026-12-08T15:30:18Z
-last_checked: 2026-12-10
+last_checked: 2026-12-11

@@ -16,10 +16,10 @@ conventions:
 otel_evidence: https://docs.langchain4j.dev/tutorials/observability/
 telemetry: own
 telemetry_docs: https://docs.langchain4j.dev/tutorials/observability/
-stars: 13500
+stars: 13502
 archived: false
-pushed_at: 2026-12-10T18:14:17Z
+pushed_at: 2026-12-11T19:12:34Z
 last_release:
   tag: 1.25.0
   published_at: 2026-12-10T13:43:17Z
-last_checked: 2026-12-10
+last_checked: 2026-12-11

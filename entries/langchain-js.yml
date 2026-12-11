@@ -12,8 +12,8 @@ telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/javascript/langchain/observability
 stars: 18395
 archived: false
-pushed_at: 2026-12-10T16:59:14Z
+pushed_at: 2026-12-11T18:41:12Z
 last_release:
-  tag: "@langchain/neo4j@0.1.37"
-  published_at: 2026-12-09T20:15:45Z
-last_checked: 2026-12-10
+  tag: "@langchain/neo4j@0.1.38"
+  published_at: 2026-12-10T20:41:55Z
+last_checked: 2026-12-11
