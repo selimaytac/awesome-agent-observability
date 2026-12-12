@@ -14,10 +14,10 @@ otlp:
 conventions:
   - genai-semconv
 otel_evidence: https://docs.nvidia.com/nemo/guardrails/latest/user-guides/tracing/index.html
-stars: 7677
+stars: 7679
 archived: false
-pushed_at: 2026-12-11T18:15:54Z
+pushed_at: 2026-12-12T11:53:14Z
 last_release:
   tag: v0.25.0
   published_at: 2026-11-19T09:28:07Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

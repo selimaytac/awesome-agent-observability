@@ -16,8 +16,8 @@ hosting: saas
 otlp: unknown
 stars: 33
 archived: false
-pushed_at: 2026-12-11T15:23:31Z
+pushed_at: 2026-12-11T21:05:01Z
 last_release:
   tag: braintrust@4.2.0
   published_at: 2026-12-10T16:56:53Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

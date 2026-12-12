@@ -11,10 +11,10 @@ tags:
   - metrics
   - tracing
 license: Apache-2.0
-stars: 5447
+stars: 5451
 archived: false
-pushed_at: 2026-12-11T14:33:01Z
+pushed_at: 2026-12-12T13:21:45Z
 last_release:
   tag: v1.1.0
   published_at: 2026-12-07T15:10:38Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

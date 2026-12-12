@@ -10,10 +10,10 @@ languages:
   - typescript
 telemetry: own
 telemetry_docs: https://openai.github.io/openai-agents-js/guides/tracing/
-stars: 4085
+stars: 4087
 archived: false
-pushed_at: 2026-12-11T10:08:26Z
+pushed_at: 2026-12-12T02:00:00Z
 last_release:
   tag: "@openai/agents-extensions@0.23.2"
   published_at: 2026-12-09T18:24:35Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

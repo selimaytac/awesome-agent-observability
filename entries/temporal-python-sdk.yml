@@ -16,10 +16,10 @@ otlp:
 otel_evidence: https://docs.temporal.io/develop/python/platform/observability
 telemetry: otel
 telemetry_docs: https://docs.temporal.io/develop/python/platform/observability
-stars: 1268
+stars: 1269
 archived: false
-pushed_at: 2026-12-11T17:43:21Z
+pushed_at: 2026-12-12T00:25:30Z
 last_release:
   tag: 1.38.0
   published_at: 2026-12-09T00:36:45Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

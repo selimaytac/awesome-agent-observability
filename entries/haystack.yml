@@ -14,10 +14,10 @@ otlp:
 otel_evidence: https://docs.haystack.deepset.ai/docs/tracing
 telemetry: own
 telemetry_docs: https://docs.haystack.deepset.ai/docs/tracing
-stars: 27211
+stars: 27213
 archived: false
 pushed_at: 2026-12-11T18:01:15Z
 last_release:
   tag: v3.6.0
   published_at: 2026-12-10T15:04:44Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

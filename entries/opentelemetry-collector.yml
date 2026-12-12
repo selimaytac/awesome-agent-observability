@@ -11,10 +11,10 @@ otlp:
   - ingest
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-collector
-stars: 7863
+stars: 7864
 archived: false
-pushed_at: 2026-12-11T19:26:21Z
+pushed_at: 2026-12-11T20:06:02Z
 last_release:
   tag: v0.167.0
   published_at: 2026-12-09T17:36:56Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

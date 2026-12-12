@@ -14,10 +14,10 @@ conventions:
   - openinference
 otel_evidence: https://arize-ai.github.io/openinference/spec/
 body: Arize AI
-stars: 1362
+stars: 1361
 archived: false
-pushed_at: 2026-12-11T03:36:02Z
+pushed_at: 2026-12-12T04:56:55Z
 last_release:
   tag: python-openinference-instrumentation-strands-agents-v0.1.26
   published_at: 2026-12-11T03:11:50Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12

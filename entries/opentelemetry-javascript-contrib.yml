@@ -13,10 +13,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-js-contrib
-stars: 950
+stars: 949
 archived: false
-pushed_at: 2026-12-11T18:03:02Z
+pushed_at: 2026-12-11T22:00:42Z
 last_release:
   tag: instrumentation-browser-navigation-v0.20.1
   published_at: 2026-12-03T15:55:58Z
-last_checked: 2026-12-11
+last_checked: 2026-12-12
