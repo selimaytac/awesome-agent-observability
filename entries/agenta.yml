@@ -15,8 +15,8 @@ license_note: Directories named ee/ use a separate license.
 hosting: self-hosted
 stars: 4992
 archived: false
-pushed_at: 2026-12-11T20:10:22Z
+pushed_at: 2026-12-13T06:22:30Z
 last_release:
   tag: v0.133.3
   published_at: 2026-12-07T22:46:39Z
-last_checked: 2026-12-12
+last_checked: 2026-12-13

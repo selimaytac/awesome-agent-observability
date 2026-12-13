@@ -16,10 +16,10 @@ otlp:
 conventions:
   - openinference
 otel_evidence: https://github.com/Arize-ai/phoenix
-stars: 12633
+stars: 12644
 archived: false
-pushed_at: 2026-12-12T12:10:22Z
+pushed_at: 2026-12-13T14:30:20Z
 last_release:
   tag: arize-phoenix-evals-v5.0.0
   published_at: 2026-12-12T10:47:19Z
-last_checked: 2026-12-12
+last_checked: 2026-12-13
