@@ -10,6 +10,8 @@ body: OpenGuardrails project
 version: unknown
 stars: 377
 archived: false
-pushed_at: 2026-12-13T15:36:09Z
-last_release: null
-last_checked: 2026-12-13
+pushed_at: 2026-12-14T14:01:01Z
+last_release:
+  tag: v7.0.0
+  published_at: 2026-12-14T14:00:52Z
+last_checked: 2026-12-14

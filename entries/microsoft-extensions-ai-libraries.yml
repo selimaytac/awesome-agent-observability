@@ -16,8 +16,8 @@ otlp:
 otel_evidence: https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai
 stars: 3290
 archived: false
-pushed_at: 2026-12-11T16:49:33Z
+pushed_at: 2026-12-14T17:55:53Z
 last_release:
   tag: v11.1.0
   published_at: 2026-12-09T01:59:52Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

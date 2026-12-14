@@ -10,10 +10,10 @@ tags:
 license: MIT
 languages:
   - python
-stars: 25142
+stars: 25152
 archived: false
-pushed_at: 2026-12-12T11:10:49Z
+pushed_at: 2026-12-14T19:12:19Z
 last_release:
   tag: v2.3.0
   published_at: 2026-10-02T22:02:27Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

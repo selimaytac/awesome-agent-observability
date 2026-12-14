@@ -18,10 +18,10 @@ otlp:
 conventions:
   - genai-semconv
 otel_evidence: https://mlflow.org/docs/latest/genai/tracing/
-stars: 29216
+stars: 29228
 archived: false
-pushed_at: 2026-12-13T17:09:58Z
+pushed_at: 2026-12-14T19:15:25Z
 last_release:
   tag: v3.18.1
   published_at: 2026-12-09T06:45:37Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

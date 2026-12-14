@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/open-telemetry/opentelemetry-java-instrumentation
 stars: 2675
 archived: false
-pushed_at: 2026-12-13T07:40:27Z
+pushed_at: 2026-12-14T18:58:19Z
 last_release:
   tag: v2.34.0
   published_at: 2026-11-18T23:41:38Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

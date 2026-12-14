@@ -12,10 +12,10 @@ tags:
 license: Apache-2.0
 hosting: both
 otlp: unknown
-stars: 6318
+stars: 6317
 archived: false
-pushed_at: 2026-12-13T14:13:07Z
+pushed_at: 2026-12-14T01:48:27Z
 last_release:
   tag: v2025.08.21-1
   published_at: 2025-08-21T18:47:38Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

@@ -10,10 +10,10 @@ repo_url: https://github.com/ggml-org/llama.cpp
 tags:
   - metrics
 license: MIT
-stars: 139117
+stars: 139256
 archived: false
-pushed_at: 2026-12-13T17:00:56Z
+pushed_at: 2026-12-14T19:19:16Z
 last_release:
   tag: v1.1.1
   published_at: 2026-12-04T08:21:49Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

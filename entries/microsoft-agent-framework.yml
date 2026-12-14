@@ -16,10 +16,10 @@ conventions:
 otel_evidence: https://learn.microsoft.com/en-us/agent-framework/user-guide/agents/agent-observability
 telemetry: otel
 telemetry_docs: https://learn.microsoft.com/en-us/agent-framework/user-guide/agents/agent-observability
-stars: 325
+stars: 343
 archived: false
-pushed_at: 2026-12-13T14:34:10Z
+pushed_at: 2026-12-14T19:08:15Z
 last_release:
   tag: python-1.27.0
   published_at: 2026-12-08T15:16:29Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14

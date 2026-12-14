@@ -15,10 +15,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://github.com/openobserve/openobserve
-stars: 23406
+stars: 23427
 archived: false
-pushed_at: 2026-12-13T17:37:58Z
+pushed_at: 2026-12-14T19:13:20Z
 last_release:
   tag: v1.3.0-rc1
   published_at: 2026-12-09T09:26:38Z
-last_checked: 2026-12-13
+last_checked: 2026-12-14
