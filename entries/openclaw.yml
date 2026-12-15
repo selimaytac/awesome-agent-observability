@@ -17,10 +17,10 @@ conventions: []
 otel_evidence: https://github.com/openclaw/openclaw/blob/main/docs/gateway/opentelemetry.md
 telemetry: otel
 telemetry_docs: https://github.com/openclaw/openclaw/blob/main/docs/gateway/opentelemetry.md
-stars: 396165
+stars: 396260
 archived: false
-pushed_at: 2026-12-14T19:23:36Z
+pushed_at: 2026-12-15T23:12:20Z
 last_release:
-  tag: v2026.12.11
-  published_at: 2026-12-14T10:47:42Z
-last_checked: 2026-12-14
+  tag: v2026.12.12
+  published_at: 2026-12-15T13:08:53Z
+last_checked: 2026-12-15

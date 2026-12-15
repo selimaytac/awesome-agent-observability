@@ -8,10 +8,10 @@ added: 2026-10-20
 license: Apache-2.0
 body: OpenGuardrails project
 version: unknown
-stars: 377
+stars: 379
 archived: false
-pushed_at: 2026-12-14T14:01:01Z
+pushed_at: 2026-12-15T03:05:20Z
 last_release:
   tag: v7.0.0
   published_at: 2026-12-14T14:00:52Z
-last_checked: 2026-12-14
+last_checked: 2026-12-15

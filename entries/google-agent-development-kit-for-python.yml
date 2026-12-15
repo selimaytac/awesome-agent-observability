@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://google.github.io/adk-docs/observability/traces/
 telemetry: otel
 telemetry_docs: https://google.github.io/adk-docs/observability/traces/
-stars: 22660
+stars: 22674
 archived: false
-pushed_at: 2026-12-14T19:13:43Z
+pushed_at: 2026-12-15T23:12:12Z
 last_release:
   tag: v2.16.1
   published_at: 2026-12-09T18:38:31Z
-last_checked: 2026-12-14
+last_checked: 2026-12-15

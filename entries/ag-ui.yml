@@ -14,10 +14,10 @@ otlp:
   - export
 conventions: unknown
 otel_evidence: https://github.com/ag-ui-protocol/ag-ui/blob/main/sdks/dotnet/docs/architecture.md
-stars: 22901
+stars: 22920
 archived: false
-pushed_at: 2026-12-14T19:13:10Z
+pushed_at: 2026-12-15T22:24:25Z
 last_release:
-  tag: release/2026-12-08
-  published_at: 2026-12-08T11:07:16Z
-last_checked: 2026-12-14
+  tag: release/2026-12-15
+  published_at: 2026-12-15T22:21:36Z
+last_checked: 2026-12-15
