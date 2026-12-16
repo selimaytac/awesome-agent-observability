@@ -17,8 +17,8 @@ telemetry: otel
 telemetry_docs: https://genkit.dev/docs/js/observability/advanced-configuration/
 stars: 6722
 archived: false
-pushed_at: 2026-12-15T22:49:10Z
+pushed_at: 2026-12-16T14:22:17Z
 last_release:
   tag: go/v1.15.0
   published_at: 2026-12-14T16:51:00Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

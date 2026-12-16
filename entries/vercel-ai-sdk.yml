@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://ai-sdk.dev/docs/ai-sdk-core/telemetry
 telemetry: otel
 telemetry_docs: https://ai-sdk.dev/docs/ai-sdk-core/telemetry
-stars: 28576
+stars: 28591
 archived: false
-pushed_at: 2026-12-15T23:10:29Z
+pushed_at: 2026-12-16T12:25:22Z
 last_release:
-  tag: "@ai-sdk/meta@3.0.1"
-  published_at: 2026-12-15T19:37:49Z
-last_checked: 2026-12-15
+  tag: "@ai-sdk/xai@5.0.64"
+  published_at: 2026-12-15T23:29:25Z
+last_checked: 2026-12-16

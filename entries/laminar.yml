@@ -17,8 +17,8 @@ otlp:
 otel_evidence: https://github.com/lmnr-ai/lmnr
 stars: 3573
 archived: false
-pushed_at: 2026-12-15T21:31:49Z
+pushed_at: 2026-12-16T13:50:03Z
 last_release:
   tag: v0.3.6
   published_at: 2026-12-13T17:38:52Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

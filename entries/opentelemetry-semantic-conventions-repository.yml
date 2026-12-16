@@ -10,8 +10,8 @@ body: OpenTelemetry
 version: 1.44.0
 stars: 705
 archived: false
-pushed_at: 2026-12-15T17:34:19Z
+pushed_at: 2026-12-16T04:40:33Z
 last_release:
   tag: v1.46.0
   published_at: 2026-12-14T17:01:54Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

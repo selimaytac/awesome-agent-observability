@@ -17,10 +17,10 @@ otlp:
 conventions:
   - openinference
 otel_evidence: https://github.com/Arize-ai/openinference
-stars: 1365
+stars: 1366
 archived: false
-pushed_at: 2026-12-15T23:06:38Z
+pushed_at: 2026-12-16T07:11:30Z
 last_release:
   tag: python-openinference-instrumentation-openai-agents-v2.9.3
   published_at: 2026-12-15T23:06:38Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

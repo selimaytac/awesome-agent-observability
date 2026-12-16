@@ -16,10 +16,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://langfuse.com/docs/opentelemetry/get-started
-stars: 38656
+stars: 38699
 archived: false
-pushed_at: 2026-12-15T21:57:44Z
+pushed_at: 2026-12-16T14:26:48Z
 last_release:
   tag: v4.99.0
   published_at: 2026-12-15T13:47:07Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

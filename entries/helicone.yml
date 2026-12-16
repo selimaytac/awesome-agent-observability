@@ -14,8 +14,8 @@ hosting: both
 otlp: unknown
 stars: 6317
 archived: false
-pushed_at: 2026-12-14T01:48:27Z
+pushed_at: 2026-12-15T23:44:41Z
 last_release:
   tag: v2025.08.21-1
   published_at: 2025-08-21T18:47:38Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

@@ -18,10 +18,10 @@ otlp:
 otel_evidence: https://docs.erpc.cloud/operation/tracing
 chains:
   - evm
-stars: 814
+stars: 815
 archived: false
-pushed_at: 2026-12-15T22:49:44Z
+pushed_at: 2026-12-16T14:11:28Z
 last_release:
   tag: 0.6.0
   published_at: 2026-12-14T13:56:29Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16

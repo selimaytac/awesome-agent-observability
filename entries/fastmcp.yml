@@ -14,10 +14,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://gofastmcp.com/servers/telemetry
-stars: 29002
+stars: 29020
 archived: false
-pushed_at: 2026-12-15T22:46:20Z
+pushed_at: 2026-12-16T14:16:23Z
 last_release:
   tag: v4.2.10
   published_at: 2026-12-15T17:58:39Z
-last_checked: 2026-12-15
+last_checked: 2026-12-16
