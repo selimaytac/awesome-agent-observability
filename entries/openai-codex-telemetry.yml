@@ -16,10 +16,10 @@ otlp:
 otel_evidence: https://developers.openai.com/codex/config-advanced
 telemetry: otel
 telemetry_docs: https://developers.openai.com/codex/config-advanced
-stars: 138767
+stars: 138877
 archived: false
-pushed_at: 2026-12-16T14:23:48Z
+pushed_at: 2026-12-17T07:15:49Z
 last_release:
   tag: rust-v0.178.0
   published_at: 2026-12-15T22:13:51Z
-last_checked: 2026-12-16
+last_checked: 2026-12-17

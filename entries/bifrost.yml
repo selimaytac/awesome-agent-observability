@@ -8,10 +8,10 @@ added: 2026-10-20
 tags:
   - mcp
 license: Apache-2.0
-stars: 10474
+stars: 10495
 archived: false
-pushed_at: 2026-12-16T14:23:37Z
+pushed_at: 2026-12-17T09:53:42Z
 last_release:
-  tag: ent-v2.9.1-base
-  published_at: 2026-12-11T06:53:22Z
-last_checked: 2026-12-16
+  tag: framework/v1.17.1
+  published_at: 2026-12-16T20:53:14Z
+last_checked: 2026-12-17

@@ -16,10 +16,10 @@ conventions:
 otel_evidence: https://strandsagents.com/docs/user-guide/sdk/observability-evaluation/traces/
 telemetry: otel
 telemetry_docs: https://strandsagents.com/docs/user-guide/sdk/observability-evaluation/traces/
-stars: 9496
+stars: 9506
 archived: false
-pushed_at: 2026-12-16T14:08:02Z
+pushed_at: 2026-12-17T08:02:31Z
 last_release:
-  tag: typescript/v1.29.0
-  published_at: 2026-12-15T21:39:14Z
-last_checked: 2026-12-16
+  tag: harness-cli/v0.7.1
+  published_at: 2026-12-16T18:53:45Z
+last_checked: 2026-12-17

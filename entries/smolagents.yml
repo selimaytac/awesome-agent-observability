@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://huggingface.co/docs/smolagents/tutorials/inspect_runs
 telemetry: external
 telemetry_docs: https://huggingface.co/docs/smolagents/tutorials/inspect_runs
-stars: 30847
+stars: 30860
 archived: false
-pushed_at: 2026-12-15T18:33:43Z
+pushed_at: 2026-12-16T19:31:26Z
 last_release:
-  tag: v1.26.0
-  published_at: 2026-05-29T05:09:47Z
-last_checked: 2026-12-16
+  tag: v1.26.1
+  published_at: 2026-12-16T19:34:24Z
+last_checked: 2026-12-17

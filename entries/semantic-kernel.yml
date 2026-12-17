@@ -17,10 +17,10 @@ conventions:
 otel_evidence: https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/observability/
 telemetry: otel
 telemetry_docs: https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/observability/
-stars: 28884
+stars: 28887
 archived: false
-pushed_at: 2026-12-15T20:13:07Z
+pushed_at: 2026-12-17T02:16:43Z
 last_release:
   tag: python-1.48.0
   published_at: 2026-12-08T15:20:01Z
-last_checked: 2026-12-16
+last_checked: 2026-12-17

@@ -15,10 +15,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://github.com/lmnr-ai/lmnr
-stars: 3573
+stars: 3574
 archived: false
-pushed_at: 2026-12-16T13:50:03Z
+pushed_at: 2026-12-17T09:39:43Z
 last_release:
   tag: v0.3.6
   published_at: 2026-12-13T17:38:52Z
-last_checked: 2026-12-16
+last_checked: 2026-12-17

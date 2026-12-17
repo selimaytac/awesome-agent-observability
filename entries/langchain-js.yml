@@ -10,10 +10,10 @@ languages:
   - typescript
 telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/javascript/langchain/observability
-stars: 18397
+stars: 18399
 archived: false
-pushed_at: 2026-12-16T08:34:23Z
+pushed_at: 2026-12-17T09:22:32Z
 last_release:
-  tag: "@langchain/google-vertexai-web@2.3.10"
-  published_at: 2026-12-14T23:39:52Z
-last_checked: 2026-12-16
+  tag: "@langchain/neo4j@0.1.39"
+  published_at: 2026-12-16T23:07:35Z
+last_checked: 2026-12-17

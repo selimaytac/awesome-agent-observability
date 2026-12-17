@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://ai.pydantic.dev/logfire/
 telemetry: otel
 telemetry_docs: https://ai.pydantic.dev/logfire/
-stars: 21730
+stars: 21747
 archived: false
-pushed_at: 2026-12-16T14:27:01Z
+pushed_at: 2026-12-17T09:55:23Z
 last_release:
-  tag: v2.81.0
-  published_at: 2026-12-11T18:51:02Z
-last_checked: 2026-12-16
+  tag: v2.82.0
+  published_at: 2026-12-16T21:33:34Z
+last_checked: 2026-12-17
