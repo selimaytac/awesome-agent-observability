@@ -14,8 +14,8 @@ telemetry: otel
 telemetry_docs: https://github.com/google/adk-js/blob/main/core/src/telemetry/setup.ts
 stars: 1534
 archived: false
-pushed_at: 2026-12-17T09:13:14Z
+pushed_at: 2026-12-18T09:32:49Z
 last_release:
-  tag: integrations-v2.6.0
-  published_at: 2026-12-10T22:19:56Z
-last_checked: 2026-12-17
+  tag: integrations-v2.7.0
+  published_at: 2026-12-18T07:14:06Z
+last_checked: 2026-12-18

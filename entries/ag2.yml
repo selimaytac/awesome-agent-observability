@@ -17,8 +17,8 @@ telemetry: otel
 telemetry_docs: https://docs.ag2.ai/latest/docs/user-guide/tracing/opentelemetry/
 stars: 5134
 archived: false
-pushed_at: 2026-12-16T21:16:02Z
+pushed_at: 2026-12-17T21:35:24Z
 last_release:
-  tag: v1.4.2
-  published_at: 2026-12-13T21:02:30Z
-last_checked: 2026-12-17
+  tag: v1.4.3
+  published_at: 2026-12-17T21:33:04Z
+last_checked: 2026-12-18

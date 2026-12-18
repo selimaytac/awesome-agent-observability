@@ -17,10 +17,10 @@ otlp:
 conventions:
   - openinference
 otel_evidence: https://github.com/Arize-ai/openinference
-stars: 1365
+stars: 1366
 archived: false
-pushed_at: 2026-12-17T07:39:33Z
+pushed_at: 2026-12-18T07:30:10Z
 last_release:
   tag: "@arizeai/openinference-instrumentation-claude-agent-sdk@0.3.14"
   published_at: 2026-12-17T07:06:21Z
-last_checked: 2026-12-17
+last_checked: 2026-12-18

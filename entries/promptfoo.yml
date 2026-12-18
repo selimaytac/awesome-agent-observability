@@ -13,10 +13,10 @@ license: MIT
 otlp:
   - ingest
 otel_evidence: https://www.promptfoo.dev/docs/tracing/
-stars: 28535
+stars: 28581
 archived: false
-pushed_at: 2026-12-17T09:48:45Z
+pushed_at: 2026-12-18T06:32:02Z
 last_release:
   tag: 0.128.0
   published_at: 2026-12-13T07:33:50Z
-last_checked: 2026-12-17
+last_checked: 2026-12-18

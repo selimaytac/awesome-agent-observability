@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://github.com/0xPlaygrounds/rig
 telemetry: own
 telemetry_docs: https://github.com/0xPlaygrounds/rig
-stars: 9477
+stars: 9486
 archived: false
-pushed_at: 2026-12-17T09:25:47Z
+pushed_at: 2026-12-18T09:24:57Z
 last_release:
   tag: v0.47.2
   published_at: 2026-12-02T20:38:38Z
-last_checked: 2026-12-17
+last_checked: 2026-12-18

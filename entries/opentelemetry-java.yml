@@ -13,10 +13,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-java
-stars: 2493
+stars: 2494
 archived: false
-pushed_at: 2026-12-14T16:06:49Z
+pushed_at: 2026-12-18T00:06:30Z
 last_release:
-  tag: v1.69.0
-  published_at: 2026-12-11T16:33:53Z
-last_checked: 2026-12-17
+  tag: v1.69.1
+  published_at: 2026-12-17T20:09:40Z
+last_checked: 2026-12-18

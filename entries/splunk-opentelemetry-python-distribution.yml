@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/signalfx/splunk-otel-python
 stars: 41
 archived: false
-pushed_at: 2026-12-16T20:23:07Z
+pushed_at: 2026-12-17T15:42:41Z
 last_release:
   tag: v2.14.0
   published_at: 2026-11-16T18:39:26Z
-last_checked: 2026-12-17
+last_checked: 2026-12-18

@@ -12,10 +12,10 @@ license: Apache-2.0
 otlp:
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation
-stars: 654
+stars: 655
 archived: false
-pushed_at: 2026-12-17T09:24:14Z
+pushed_at: 2026-12-17T22:20:58Z
 last_release:
   tag: v1.0.1
   published_at: 2026-12-11T00:14:51Z
-last_checked: 2026-12-17
+last_checked: 2026-12-18
