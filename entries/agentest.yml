@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../schema/entry.schema.json
+name: agentest
+url: https://github.com/srpadmanabhuni/agentest
+description: Offline, deterministic checks of recorded OpenTelemetry agent traces, covering tool calls, approvals and reply claims.
+type: tool
+category: evaluation
+added: 2026-12-18
+docs_url: https://github.com/srpadmanabhuni/agentest/blob/main/docs/integrations/otel-genai-compatibility.md
+tags:
+  - evals
+  - tracing
+license: Apache-2.0
+languages:
+  - python
+hosting: self-hosted
+otlp:
+  - ingest
+conventions:
+  - genai-semconv
+otel_evidence: https://github.com/srpadmanabhuni/agentest/blob/main/docs/integrations/otel-genai-compatibility.md
+vendor_affiliation: Author and maintainer of the project.
