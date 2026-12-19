@@ -17,8 +17,8 @@ conventions:
 otel_evidence: https://github.com/arthur-ai/arthur-engine
 stars: 93
 archived: false
-pushed_at: 2026-12-18T08:26:48Z
+pushed_at: 2026-12-19T08:23:53Z
 last_release:
-  tag: 2.1.1210
-  published_at: 2026-12-17T16:59:58Z
-last_checked: 2026-12-18
+  tag: 2.1.1219
+  published_at: 2026-12-18T20:29:48Z
+last_checked: 2026-12-19

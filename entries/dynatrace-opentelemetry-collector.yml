@@ -13,8 +13,8 @@ otlp:
 otel_evidence: https://github.com/Dynatrace/dynatrace-otel-collector
 stars: 46
 archived: false
-pushed_at: 2026-12-18T09:38:25Z
+pushed_at: 2026-12-19T03:32:40Z
 last_release:
   tag: v0.63.0
   published_at: 2026-12-15T04:38:11Z
-last_checked: 2026-12-18
+last_checked: 2026-12-19

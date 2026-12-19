@@ -12,10 +12,10 @@ languages:
   - python
 telemetry: external
 telemetry_docs: https://github.com/assafelovic/gpt-researcher
-stars: 31226
+stars: 31240
 archived: false
-pushed_at: 2026-12-16T10:50:07Z
+pushed_at: 2026-12-19T09:09:04Z
 last_release:
   tag: v3.8.1
   published_at: 2026-12-16T09:03:48Z
-last_checked: 2026-12-18
+last_checked: 2026-12-19

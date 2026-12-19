@@ -11,10 +11,10 @@ license: Apache-2.0 AND MIT
 license_note: Relicensing from MIT to Apache-2.0 is in progress; older contributions remain MIT.
 languages:
   - typescript
-stars: 13938
+stars: 13943
 archived: false
-pushed_at: 2026-12-18T08:46:57Z
+pushed_at: 2026-12-19T02:11:32Z
 last_release:
   tag: v2.6.0
   published_at: 2026-12-17T19:00:23Z
-last_checked: 2026-12-18
+last_checked: 2026-12-19
