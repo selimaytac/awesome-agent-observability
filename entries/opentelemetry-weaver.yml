@@ -10,10 +10,10 @@ tags:
 license: Apache-2.0
 languages:
   - rust
-stars: 565
+stars: 571
 archived: false
 pushed_at: 2026-12-18T21:35:09Z
 last_release:
   tag: v0.30.0
   published_at: 2026-12-18T22:14:57Z
-last_checked: 2026-12-19
+last_checked: 2026-12-20

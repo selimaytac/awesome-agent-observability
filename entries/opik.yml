@@ -14,10 +14,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://github.com/comet-ml/opik
-stars: 23661
+stars: 23676
 archived: false
-pushed_at: 2026-12-18T21:42:36Z
+pushed_at: 2026-12-19T16:09:28Z
 last_release:
   tag: 2.5.7
   published_at: 2026-12-18T17:14:09Z
-last_checked: 2026-12-19
+last_checked: 2026-12-20
