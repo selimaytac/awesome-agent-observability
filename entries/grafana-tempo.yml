@@ -14,10 +14,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://grafana.com/docs/tempo/latest/
-stars: 5630
+stars: 5631
 archived: false
-pushed_at: 2026-12-19T18:52:24Z
+pushed_at: 2026-12-21T09:51:23Z
 last_release:
   tag: v3.1.2
   published_at: 2026-12-10T12:14:14Z
-last_checked: 2026-12-20
+last_checked: 2026-12-21

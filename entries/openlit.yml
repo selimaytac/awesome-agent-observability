@@ -18,10 +18,10 @@ otlp:
 conventions:
   - genai-semconv
 otel_evidence: https://github.com/openlit/openlit
-stars: 3170
+stars: 3173
 archived: false
-pushed_at: 2026-12-16T13:26:02Z
+pushed_at: 2026-12-21T07:17:09Z
 last_release:
   tag: openlit-2.2.0
   published_at: 2026-11-19T23:31:20Z
-last_checked: 2026-12-20
+last_checked: 2026-12-21

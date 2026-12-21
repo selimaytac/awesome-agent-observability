@@ -12,8 +12,8 @@ languages:
   - python
 stars: 12
 archived: false
-pushed_at: 2026-12-19T08:05:55Z
+pushed_at: 2026-12-21T01:36:48Z
 last_release:
-  tag: v0.1.4
-  published_at: 2026-12-19T08:06:06Z
-last_checked: 2026-12-20
+  tag: v0.2.0
+  published_at: 2026-12-20T19:10:08Z
+last_checked: 2026-12-21

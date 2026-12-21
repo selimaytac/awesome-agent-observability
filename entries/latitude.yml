@@ -13,10 +13,10 @@ hosting: self-hosted
 otlp:
   - ingest
 otel_evidence: https://github.com/latitude-dev/latitude-llm
-stars: 4776
+stars: 4777
 archived: false
-pushed_at: 2026-12-18T00:03:11Z
+pushed_at: 2026-12-21T06:35:03Z
 last_release:
   tag: cli-7.18.0
   published_at: 2026-10-27T12:48:29Z
-last_checked: 2026-12-20
+last_checked: 2026-12-21
