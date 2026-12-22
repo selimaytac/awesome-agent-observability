@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/open-telemetry/opentelemetry-dotnet
 stars: 3774
 archived: false
-pushed_at: 2026-12-21T06:16:27Z
+pushed_at: 2026-12-21T12:42:04Z
 last_release:
   tag: core-1.22.0
   published_at: 2026-12-14T10:09:44Z
-last_checked: 2026-12-21
+last_checked: 2026-12-22

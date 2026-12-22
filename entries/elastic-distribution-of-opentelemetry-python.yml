@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/elastic/elastic-otel-python
 stars: 16
 archived: false
-pushed_at: 2026-12-21T10:32:10Z
+pushed_at: 2026-12-21T18:32:16Z
 last_release:
-  tag: v1.19.1
-  published_at: 2026-11-16T12:57:45Z
-last_checked: 2026-12-21
+  tag: v1.20.0
+  published_at: 2026-12-21T11:20:37Z
+last_checked: 2026-12-22

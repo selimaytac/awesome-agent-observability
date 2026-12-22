@@ -10,10 +10,10 @@ languages:
   - typescript
 telemetry: own
 telemetry_docs: https://voltagent.dev/observability-docs/
-stars: 11198
+stars: 11203
 archived: false
-pushed_at: 2026-12-07T18:32:17Z
+pushed_at: 2026-12-21T14:43:28Z
 last_release:
   tag: "@voltagent/core@2.11.1"
   published_at: 2026-11-04T16:38:41Z
-last_checked: 2026-12-21
+last_checked: 2026-12-22

@@ -15,8 +15,8 @@ chains:
   - evm
 stars: 3643
 archived: false
-pushed_at: 2026-12-21T09:43:29Z
+pushed_at: 2026-12-22T07:34:19Z
 last_release:
-  tag: viem@2.58.14
-  published_at: 2026-12-17T04:41:13Z
-last_checked: 2026-12-21
+  tag: viem@2.58.15
+  published_at: 2026-12-21T20:20:15Z
+last_checked: 2026-12-22

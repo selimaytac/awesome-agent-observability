@@ -10,10 +10,10 @@ languages:
   - typescript
 telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/javascript/langchain/observability
-stars: 18403
+stars: 18404
 archived: false
-pushed_at: 2026-12-19T01:36:04Z
+pushed_at: 2026-12-22T09:10:44Z
 last_release:
   tag: langchain@1.6.13
   published_at: 2026-12-18T16:02:04Z
-last_checked: 2026-12-21
+last_checked: 2026-12-22

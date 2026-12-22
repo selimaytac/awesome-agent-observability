@@ -20,8 +20,8 @@ chains:
   - evm
 stars: 817
 archived: false
-pushed_at: 2026-12-21T10:35:30Z
+pushed_at: 2026-12-21T17:53:55Z
 last_release:
   tag: 0.7.0
   published_at: 2026-12-18T14:17:44Z
-last_checked: 2026-12-21
+last_checked: 2026-12-22
