@@ -15,8 +15,8 @@ telemetry: unknown
 telemetry_docs: https://docs.embabel.com/
 stars: 4592
 archived: false
-pushed_at: 2026-12-22T05:30:22Z
+pushed_at: 2026-12-23T03:22:27Z
 last_release:
-  tag: v1.5.5
-  published_at: 2026-12-06T20:50:02Z
-last_checked: 2026-12-22
+  tag: v1.5.6
+  published_at: 2026-12-23T04:45:34Z
+last_checked: 2026-12-23

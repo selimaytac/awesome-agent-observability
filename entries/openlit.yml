@@ -20,8 +20,8 @@ conventions:
 otel_evidence: https://github.com/openlit/openlit
 stars: 3176
 archived: false
-pushed_at: 2026-12-21T07:17:09Z
+pushed_at: 2026-12-22T10:35:06Z
 last_release:
   tag: openlit-2.2.0
   published_at: 2026-11-19T23:31:20Z
-last_checked: 2026-12-22
+last_checked: 2026-12-23

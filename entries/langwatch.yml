@@ -16,10 +16,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://langwatch.ai/docs/integration/opentelemetry/guide
-stars: 5093
+stars: 5095
 archived: false
-pushed_at: 2026-12-22T10:11:20Z
+pushed_at: 2026-12-23T10:08:20Z
 last_release:
-  tag: typescript-sdk@v3.2.0
-  published_at: 2026-12-19T08:41:36Z
-last_checked: 2026-12-22
+  tag: python-sdk@v2.3.0
+  published_at: 2026-12-22T13:03:14Z
+last_checked: 2026-12-23

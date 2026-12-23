@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://ai-sdk.dev/docs/ai-sdk-core/telemetry
 telemetry: otel
 telemetry_docs: https://ai-sdk.dev/docs/ai-sdk-core/telemetry
-stars: 28685
+stars: 28703
 archived: false
-pushed_at: 2026-12-22T07:04:17Z
+pushed_at: 2026-12-23T08:20:48Z
 last_release:
-  tag: "@ai-sdk/workflow-harness@1.0.223"
-  published_at: 2026-12-21T23:19:11Z
-last_checked: 2026-12-22
+  tag: "@ai-sdk/workflow-harness@1.0.224"
+  published_at: 2026-12-22T15:44:47Z
+last_checked: 2026-12-23

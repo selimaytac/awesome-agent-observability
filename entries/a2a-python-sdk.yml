@@ -13,10 +13,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/a2aproject/a2a-python
-stars: 2298
+stars: 2299
 archived: false
-pushed_at: 2026-12-22T09:56:59Z
+pushed_at: 2026-12-22T15:46:11Z
 last_release:
   tag: v1.4.1
   published_at: 2026-12-08T11:13:23Z
-last_checked: 2026-12-22
+last_checked: 2026-12-23

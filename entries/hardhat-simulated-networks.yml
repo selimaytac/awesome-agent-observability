@@ -15,8 +15,8 @@ chains:
   - evm
 stars: 8532
 archived: false
-pushed_at: 2026-12-22T00:10:56Z
+pushed_at: 2026-12-23T09:44:52Z
 last_release:
   tag: hardhat@3.25.0
   published_at: 2026-12-09T17:24:10Z
-last_checked: 2026-12-22
+last_checked: 2026-12-23
