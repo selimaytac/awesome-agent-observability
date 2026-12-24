@@ -13,10 +13,10 @@ agent_types:
 license: MIT
 languages:
   - typescript
-stars: 20021
+stars: 20036
 archived: false
-pushed_at: 2026-12-23T08:57:09Z
+pushed_at: 2026-12-24T05:24:40Z
 last_release:
   tag: v20.1.4
   published_at: 2026-12-20T16:31:55Z
-last_checked: 2026-12-23
+last_checked: 2026-12-24

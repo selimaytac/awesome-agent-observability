@@ -17,8 +17,8 @@ body: Tempo
 chains:
   - tempo
   - evm
-stars: 100
+stars: 101
 archived: false
-pushed_at: 2026-12-22T22:06:19Z
+pushed_at: 2026-12-24T05:41:45Z
 last_release: null
-last_checked: 2026-12-23
+last_checked: 2026-12-24

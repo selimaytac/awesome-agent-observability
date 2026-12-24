@@ -20,8 +20,8 @@ telemetry: otel
 telemetry_docs: https://docs.quarkiverse.io/quarkus-langchain4j/dev/observability.html
 stars: 325
 archived: false
-pushed_at: 2026-12-22T23:47:57Z
+pushed_at: 2026-12-23T14:45:45Z
 last_release:
   tag: 2.1.0.CR1
   published_at: 2026-12-13T08:56:34Z
-last_checked: 2026-12-23
+last_checked: 2026-12-24

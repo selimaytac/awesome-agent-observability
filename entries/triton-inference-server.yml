@@ -15,10 +15,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://github.com/triton-inference-server/server/blob/main/docs/user_guide/trace.md
-stars: 11223
+stars: 11225
 archived: false
 pushed_at: 2026-12-23T05:42:25Z
 last_release:
   tag: v2.76.0
   published_at: 2026-12-22T22:01:35Z
-last_checked: 2026-12-23
+last_checked: 2026-12-24

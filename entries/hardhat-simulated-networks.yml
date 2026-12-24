@@ -13,10 +13,10 @@ license: MIT
 license_note: Each package of the monorepo has its own LICENSE file; the hardhat package is MIT.
 chains:
   - evm
-stars: 8532
+stars: 8533
 archived: false
-pushed_at: 2026-12-23T09:44:52Z
+pushed_at: 2026-12-24T08:30:22Z
 last_release:
   tag: hardhat@3.25.0
   published_at: 2026-12-09T17:24:10Z
-last_checked: 2026-12-23
+last_checked: 2026-12-24

@@ -11,6 +11,6 @@ otlp:
 otel_evidence: https://github.com/newrelic/newrelic-opentelemetry-examples
 stars: 121
 archived: false
-pushed_at: 2026-12-17T20:34:58Z
+pushed_at: 2026-12-23T18:00:30Z
 last_release: null
-last_checked: 2026-12-23
+last_checked: 2026-12-24
