@@ -24,8 +24,8 @@ chains:
   - solana
   - aptos
   - stellar
-stars: 6885
+stars: 6887
 archived: false
 pushed_at: 2026-12-23T19:43:21Z
 last_release: null
-last_checked: 2026-12-24
+last_checked: 2026-12-25

@@ -19,10 +19,10 @@ conventions:
 otel_evidence: https://geminicli.com/docs/cli/telemetry/
 telemetry: otel
 telemetry_docs: https://geminicli.com/docs/cli/telemetry/
-stars: 110219
+stars: 110252
 archived: false
 pushed_at: 2026-12-24T01:27:37Z
 last_release:
   tag: v0.74.1
   published_at: 2026-12-17T20:49:21Z
-last_checked: 2026-12-24
+last_checked: 2026-12-25

@@ -19,8 +19,8 @@ chains:
   - evm
 stars: 197
 archived: false
-pushed_at: 2026-12-24T10:19:39Z
+pushed_at: 2026-12-25T05:51:26Z
 last_release:
-  tag: mppx@0.24.0
-  published_at: 2026-12-23T20:58:02Z
-last_checked: 2026-12-24
+  tag: mppx@0.24.2
+  published_at: 2026-12-25T05:51:27Z
+last_checked: 2026-12-25

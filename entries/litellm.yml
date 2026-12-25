@@ -17,10 +17,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://docs.litellm.ai/docs/observability/opentelemetry_integration
-stars: 65656
+stars: 65909
 archived: false
-pushed_at: 2026-12-24T10:26:53Z
+pushed_at: 2026-12-25T10:35:01Z
 last_release:
-  tag: v1.115.0
-  published_at: 2026-12-22T21:49:52Z
-last_checked: 2026-12-24
+  tag: v1.115.1
+  published_at: 2026-12-25T02:10:08Z
+last_checked: 2026-12-25

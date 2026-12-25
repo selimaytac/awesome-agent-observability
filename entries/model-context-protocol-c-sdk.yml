@@ -15,10 +15,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://github.com/modelcontextprotocol/csharp-sdk/blob/main/samples/AspNetCoreMcpServer/README.md
-stars: 4705
+stars: 4707
 archived: false
-pushed_at: 2026-12-24T01:35:32Z
+pushed_at: 2026-12-24T20:50:23Z
 last_release:
   tag: v2.5.0
   published_at: 2026-12-18T01:12:43Z
-last_checked: 2026-12-24
+last_checked: 2026-12-25

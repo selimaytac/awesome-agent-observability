@@ -14,10 +14,10 @@ license: proprietary
 license_note: The JavaScript SDK is Apache-2.0.
 hosting: saas
 otlp: unknown
-stars: 33
+stars: 34
 archived: false
-pushed_at: 2026-12-23T18:46:03Z
+pushed_at: 2026-12-24T17:33:55Z
 last_release:
   tag: braintrust@4.4.0
   published_at: 2026-12-21T18:18:27Z
-last_checked: 2026-12-24
+last_checked: 2026-12-25

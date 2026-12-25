@@ -13,10 +13,10 @@ otlp:
 otel_evidence: https://kagent.dev/docs/kagent/1.x/observability/tracing/
 telemetry: otel
 telemetry_docs: https://kagent.dev/docs/kagent/1.x/observability/tracing/
-stars: 4819
+stars: 4828
 archived: false
-pushed_at: 2026-12-23T17:34:06Z
+pushed_at: 2026-12-24T15:48:40Z
 last_release:
   tag: v1.1.1
   published_at: 2026-12-23T14:28:36Z
-last_checked: 2026-12-24
+last_checked: 2026-12-25
