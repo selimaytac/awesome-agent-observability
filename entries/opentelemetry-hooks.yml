@@ -17,10 +17,10 @@ otlp:
 conventions:
   - genai-semconv
 otel_evidence: https://github.com/o11y-dev/opentelemetry-hooks
-stars: 43
+stars: 44
 archived: false
 pushed_at: 2026-12-15T22:09:20Z
 last_release:
   tag: v0.16.0
   published_at: 2026-12-08T12:40:01Z
-last_checked: 2026-12-25
+last_checked: 2026-12-26

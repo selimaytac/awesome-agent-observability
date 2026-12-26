@@ -16,8 +16,8 @@ conventions: []
 otel_evidence: https://github.com/a2aproject/a2a-java/blob/main/docs/content/dev/extra/opentelemetry.md
 stars: 533
 archived: false
-pushed_at: 2026-12-23T21:23:24Z
+pushed_at: 2026-12-25T21:23:13Z
 last_release:
   tag: v1.6.0.Final
   published_at: 2026-12-17T19:43:18Z
-last_checked: 2026-12-25
+last_checked: 2026-12-26

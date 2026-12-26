@@ -10,10 +10,10 @@ docs_url: https://docs.sglang.io/docs/references/production_metrics
 tags:
   - metrics
 license: Apache-2.0
-stars: 40197
+stars: 40218
 archived: false
-pushed_at: 2026-12-25T10:37:42Z
+pushed_at: 2026-12-26T09:55:12Z
 last_release:
   tag: v1.0.1
   published_at: 2026-12-22T05:08:06Z
-last_checked: 2026-12-25
+last_checked: 2026-12-26

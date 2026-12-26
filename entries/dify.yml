@@ -14,10 +14,10 @@ languages:
   - python
 telemetry: own
 telemetry_docs: https://github.com/langgenius/dify
-stars: 163696
+stars: 163728
 archived: false
-pushed_at: 2026-12-25T10:18:07Z
+pushed_at: 2026-12-26T09:32:50Z
 last_release:
   tag: 1.21.1
   published_at: 2026-12-25T04:20:58Z
-last_checked: 2026-12-25
+last_checked: 2026-12-26

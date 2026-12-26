@@ -12,10 +12,10 @@ otlp: unknown
 otel_evidence: https://github.com/google/adk-js/blob/main/core/src/telemetry/setup.ts
 telemetry: otel
 telemetry_docs: https://github.com/google/adk-js/blob/main/core/src/telemetry/setup.ts
-stars: 1577
+stars: 1578
 archived: false
 pushed_at: 2026-12-19T09:51:48Z
 last_release:
   tag: integrations-v2.7.0
   published_at: 2026-12-18T07:14:06Z
-last_checked: 2026-12-25
+last_checked: 2026-12-26
