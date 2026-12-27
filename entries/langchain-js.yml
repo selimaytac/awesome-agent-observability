@@ -12,8 +12,8 @@ telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/javascript/langchain/observability
 stars: 18410
 archived: false
-pushed_at: 2026-12-24T13:38:05Z
+pushed_at: 2026-12-27T00:12:11Z
 last_release:
   tag: "@langchain/anthropic@1.6.12"
   published_at: 2026-12-22T20:06:35Z
-last_checked: 2026-12-26
+last_checked: 2026-12-27
