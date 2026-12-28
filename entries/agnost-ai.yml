@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../schema/entry.schema.json
+name: Agnost AI
+url: https://agnost.ai
+docs_url: https://docs.agnost.ai
+description: Hosted platform that reads agent conversations and OTel traces, finds failures and user frustration, and turns them into evals.
+type: platform
+category: platforms
+subcategory: llm-agent
+added: 2026-12-02
+tags:
+  - tracing
+  - evals
+  - cost
+license: proprietary
+hosting: both
+languages:
+  - python
+  - typescript
+  - go
+otlp:
+  - ingest
+conventions:
+  - genai-semconv
+otel_evidence: https://docs.agnost.ai/otel
+vendor_affiliation: Co-founder of Agnost AI.
