@@ -16,10 +16,10 @@ conventions:
 otel_evidence: https://strandsagents.com/docs/user-guide/sdk/observability-evaluation/traces/
 telemetry: otel
 telemetry_docs: https://strandsagents.com/docs/user-guide/sdk/observability-evaluation/traces/
-stars: 9570
+stars: 9580
 archived: false
-pushed_at: 2026-12-25T08:00:33Z
+pushed_at: 2026-12-28T07:56:29Z
 last_release:
   tag: typescript/v1.30.0
   published_at: 2026-12-23T19:42:49Z
-last_checked: 2026-12-27
+last_checked: 2026-12-28

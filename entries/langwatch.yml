@@ -16,10 +16,10 @@ hosting: both
 otlp:
   - ingest
 otel_evidence: https://langwatch.ai/docs/integration/opentelemetry/guide
-stars: 5108
+stars: 5110
 archived: false
-pushed_at: 2026-12-27T10:17:28Z
+pushed_at: 2026-12-28T11:30:27Z
 last_release:
-  tag: mcp-server@v3.5.0
-  published_at: 2026-12-27T09:25:09Z
-last_checked: 2026-12-27
+  tag: clickhouse-serverless@v0.7.0
+  published_at: 2026-12-27T12:57:51Z
+last_checked: 2026-12-28

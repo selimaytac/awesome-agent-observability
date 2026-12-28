@@ -10,10 +10,10 @@ tags:
   - metrics
 license: Apache-2.0
 hosting: self-hosted
-stars: 68471
+stars: 68493
 archived: false
-pushed_at: 2026-12-26T21:55:16Z
+pushed_at: 2026-12-28T01:41:41Z
 last_release:
   tag: v3.17.0
   published_at: 2026-12-11T09:08:54Z
-last_checked: 2026-12-27
+last_checked: 2026-12-28

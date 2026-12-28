@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/a2aproject/a2a-python
 stars: 2303
 archived: false
-pushed_at: 2026-12-23T15:56:03Z
+pushed_at: 2026-12-28T11:20:07Z
 last_release:
   tag: v1.4.1
   published_at: 2026-12-08T11:13:23Z
-last_checked: 2026-12-27
+last_checked: 2026-12-28

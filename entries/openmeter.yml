@@ -13,8 +13,8 @@ languages:
   - go
 stars: 2510
 archived: false
-pushed_at: 2026-12-25T11:00:09Z
+pushed_at: 2026-12-28T10:22:16Z
 last_release:
   tag: v1.0.0-beta.242
   published_at: 2026-12-23T13:32:58Z
-last_checked: 2026-12-27
+last_checked: 2026-12-28

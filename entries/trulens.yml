@@ -14,10 +14,10 @@ languages:
   - python
 otlp: unknown
 otel_evidence: https://www.trulens.org/
-stars: 3734
+stars: 3735
 archived: false
-pushed_at: 2026-12-25T12:58:11Z
+pushed_at: 2026-12-27T21:04:16Z
 last_release:
   tag: trulens-2.17.2
   published_at: 2026-12-14T20:03:02Z
-last_checked: 2026-12-27
+last_checked: 2026-12-28

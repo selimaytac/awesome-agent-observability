@@ -14,8 +14,8 @@ chains:
   - ethereum
 stars: 3631
 archived: false
-pushed_at: 2026-12-27T10:21:20Z
+pushed_at: 2026-12-28T11:32:46Z
 last_release:
   tag: v3.9.0
   published_at: 2026-12-23T11:23:23Z
-last_checked: 2026-12-27
+last_checked: 2026-12-28
