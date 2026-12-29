@@ -14,10 +14,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/traceloop/openllmetry
-stars: 7605
+stars: 7608
 archived: false
-pushed_at: 2026-12-27T16:08:41Z
+pushed_at: 2026-12-29T09:29:44Z
 last_release:
   tag: 0.64.2
   published_at: 2026-12-22T14:17:33Z
-last_checked: 2026-12-28
+last_checked: 2026-12-29

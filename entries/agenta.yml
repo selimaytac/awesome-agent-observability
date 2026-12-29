@@ -13,10 +13,10 @@ tags:
 license: MIT
 license_note: Directories named ee/ use a separate license.
 hosting: self-hosted
-stars: 5021
+stars: 5022
 archived: false
-pushed_at: 2026-12-28T10:31:19Z
+pushed_at: 2026-12-28T23:21:23Z
 last_release:
   tag: v0.133.9
   published_at: 2026-12-24T10:28:46Z
-last_checked: 2026-12-28
+last_checked: 2026-12-29

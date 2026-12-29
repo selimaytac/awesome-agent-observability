@@ -12,8 +12,8 @@ telemetry: own
 telemetry_docs: https://openai.github.io/openai-agents-js/guides/tracing/
 stars: 4175
 archived: false
-pushed_at: 2026-12-28T03:52:54Z
+pushed_at: 2026-12-29T09:53:57Z
 last_release:
   tag: "@openai/agents-extensions@0.25.0"
   published_at: 2026-12-21T21:15:54Z
-last_checked: 2026-12-28
+last_checked: 2026-12-29

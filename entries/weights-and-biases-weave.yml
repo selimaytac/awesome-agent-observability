@@ -11,10 +11,10 @@ tags:
   - evals
 license: Apache-2.0
 otlp: unknown
-stars: 1159
+stars: 1161
 archived: false
-pushed_at: 2026-12-23T18:17:46Z
+pushed_at: 2026-12-29T00:17:43Z
 last_release:
   tag: v0.54.1
   published_at: 2026-11-05T22:55:06Z
-last_checked: 2026-12-28
+last_checked: 2026-12-29

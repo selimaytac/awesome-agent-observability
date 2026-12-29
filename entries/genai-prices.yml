@@ -11,10 +11,10 @@ license: MIT
 languages:
   - python
   - typescript
-stars: 444
+stars: 446
 archived: false
-pushed_at: 2026-12-28T08:24:43Z
+pushed_at: 2026-12-29T10:50:36Z
 last_release:
-  tag: v0.4.1
-  published_at: 2026-12-22T00:04:12Z
-last_checked: 2026-12-28
+  tag: v0.4.2
+  published_at: 2026-12-28T17:56:26Z
+last_checked: 2026-12-29

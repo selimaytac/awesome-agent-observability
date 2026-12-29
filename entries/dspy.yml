@@ -14,10 +14,10 @@ otlp: unknown
 conventions: unknown
 telemetry: own
 telemetry_docs: https://github.com/stanfordnlp/dspy/blob/main/docs/docs/tutorials/observability/index.md
-stars: 39704
+stars: 39728
 archived: false
 pushed_at: 2026-12-28T03:28:18Z
 last_release:
   tag: 3.5.1
   published_at: 2026-12-18T22:02:53Z
-last_checked: 2026-12-28
+last_checked: 2026-12-29
