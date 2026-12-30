@@ -2,7 +2,7 @@
 
 > A neutral list of resources for observing AI agents in development and production: standards, instrumentation, frameworks, platforms, gateways, evaluation, cost, safety signals, and on-chain agents and payments, with an OpenTelemetry focus.
 
-The list covers every kind of agent, from coding and customer support agents to enterprise workflows, research and agents that make payments, and every place they run, from cloud providers and enterprise vendors to open source projects. It holds 439 entries.
+The list covers every kind of agent, from coding and customer support agents to enterprise workflows, research and agents that make payments, and every place they run, from cloud providers and enterprise vendors to open source projects. It holds 438 entries.
 
 Open source and commercial entries are listed side by side, in alphabetical order inside each section, never by preference or payment. There is no sponsored placement. Inclusion says nothing about quality, and the list takes no side between competing projects. Disclosure: the maintainer of this list also builds [hashspan](https://github.com/selimaytac/hashspan), which is listed under On-chain agents and payments like any other entry, and reported some of the issues listed under Findings. Entries submitted by people who work on the project carry a `vendor_affiliation` field in their data file.
 
@@ -420,7 +420,6 @@ Guardrails and runtime monitoring that emit telemetry, limited to their observab
 - [Amazon Bedrock Guardrails CloudWatch metrics](https://docs.aws.amazon.com/bedrock/latest/userguide/monitoring-guardrails-cw-metrics.html) - Documentation of CloudWatch metrics for guardrail invocations, interventions, latency and errors.
 - [Arthur Engine](https://github.com/arthur-ai/arthur-engine) - Monitoring and governance engine that ingests OpenInference traces, runs evaluations on live traces and enforces guardrails. `OTel` `OpenInference` `OSS` `Self-hosted`
 - [Google Cloud Model Armor](https://docs.cloud.google.com/model-armor/overview) - Google Cloud service that screens prompts and responses of AI applications, with a monitoring dashboard. `Proprietary` `SaaS`
-- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Python framework for validating inputs and outputs of language models, with guard invocations traced through an OpenInference instrumentor. `OTel` `OpenInference` `OSS`
 - [IBM watsonx.governance](https://www.ibm.com/products/watsonx-governance) - Product page for continuous monitoring and governance of AI systems for compliance and operational risk. `Proprietary` `SaaS`
 - [Langfuse security and guardrails](https://langfuse.com/docs/security-and-guardrails) - Guide to monitoring and evaluating prompt injection, PII leakage and harmful content with Langfuse and guardrail libraries.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding guardrails to LLM applications, with OpenTelemetry tracing of guardrail execution. ([Docs](https://docs.nvidia.com/nemo/guardrails/latest/user-guides/tracing/index.html)) `OTel` `GenAI semconv` `OSS`
@@ -723,6 +722,7 @@ Other curated lists that cover parts of this topic.
 <summary>Entries kept for reference: archived upstream, superseded, or historical.</summary>
 
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft multi-agent framework whose tracing is built on OpenTelemetry and follows its semantic conventions for agents and tools. ([Telemetry](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tracing.html)) `OTel` `GenAI semconv` `OSS` Archived upstream.
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Python framework for validating inputs and outputs of language models, with guard invocations traced through an OpenInference instrumentor. `OTel` `OpenInference` `OSS` Archived upstream.
 - [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) - Open source library for connecting and profiling teams of agents, with OpenTelemetry-based observability. ([Docs](https://docs.nvidia.com/nemo/agent-toolkit/latest/)) `OTel` `OSS` Archived upstream.
 - [OpenTelemetry contrib Vertex AI instrumentation for Python](https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation-genai/opentelemetry-instrumentation-vertexai) - Deprecated OpenTelemetry instrumentation package for the Vertex AI client library in Python. `OSS` Kept because: Deprecated in the GenAI package migration of opentelemetry-python-contrib, with no replacement package planned (README, 2026-10-20).
 

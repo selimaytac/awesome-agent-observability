@@ -282,7 +282,6 @@ To choose a tool, filter entries.json by `category`, `tags`, `otlp`, `convention
 - [Amazon Bedrock Guardrails CloudWatch metrics](https://docs.aws.amazon.com/bedrock/latest/userguide/monitoring-guardrails-cw-metrics.html): Documentation of CloudWatch metrics for guardrail invocations, interventions, latency and errors.
 - [Arthur Engine](https://github.com/arthur-ai/arthur-engine): Monitoring and governance engine that ingests OpenInference traces, runs evaluations on live traces and enforces guardrails.
 - [Google Cloud Model Armor](https://docs.cloud.google.com/model-armor/overview): Google Cloud service that screens prompts and responses of AI applications, with a monitoring dashboard.
-- [Guardrails AI](https://github.com/guardrails-ai/guardrails): Python framework for validating inputs and outputs of language models, with guard invocations traced through an OpenInference instrumentor.
 - [IBM watsonx.governance](https://www.ibm.com/products/watsonx-governance): Product page for continuous monitoring and governance of AI systems for compliance and operational risk.
 - [Langfuse security and guardrails](https://langfuse.com/docs/security-and-guardrails): Guide to monitoring and evaluating prompt injection, PII leakage and harmful content with Langfuse and guardrail libraries.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails): Toolkit for adding guardrails to LLM applications, with OpenTelemetry tracing of guardrail execution.

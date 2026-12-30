@@ -13,10 +13,10 @@ agent_types:
 license: MIT
 languages:
   - python
-stars: 3706
+stars: 3715
 archived: false
-pushed_at: 2026-12-29T06:42:16Z
+pushed_at: 2026-12-30T10:28:24Z
 last_release:
-  tag: 0.3.298
-  published_at: 2026-12-16T13:53:21Z
-last_checked: 2026-12-29
+  tag: 0.3.299
+  published_at: 2026-12-29T21:36:11Z
+last_checked: 2026-12-30

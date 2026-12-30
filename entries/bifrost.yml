@@ -8,10 +8,10 @@ added: 2026-10-20
 tags:
   - mcp
 license: Apache-2.0
-stars: 10732
+stars: 10757
 archived: false
-pushed_at: 2026-12-29T08:52:59Z
+pushed_at: 2026-12-30T09:27:57Z
 last_release:
-  tag: transports/v2.10.0
-  published_at: 2026-12-28T19:35:38Z
-last_checked: 2026-12-29
+  tag: ent-v2.10.0-base
+  published_at: 2026-12-29T11:58:12Z
+last_checked: 2026-12-30

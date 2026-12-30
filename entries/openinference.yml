@@ -19,8 +19,8 @@ conventions:
 otel_evidence: https://github.com/Arize-ai/openinference
 stars: 1385
 archived: false
-pushed_at: 2026-12-29T06:22:43Z
+pushed_at: 2026-12-30T07:30:19Z
 last_release:
   tag: "@arizeai/openinference-instrumentation-claude-agent-sdk@0.3.14"
   published_at: 2026-12-17T07:06:21Z
-last_checked: 2026-12-29
+last_checked: 2026-12-30

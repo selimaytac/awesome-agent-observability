@@ -13,10 +13,10 @@ otlp:
 otel_evidence: https://docs.crewai.com/en/observability/tracing
 telemetry: otel
 telemetry_docs: https://docs.crewai.com/en/observability/tracing
-stars: 62373
+stars: 62402
 archived: false
-pushed_at: 2026-12-28T10:31:17Z
+pushed_at: 2026-12-30T00:29:36Z
 last_release:
   tag: 1.15.56
   published_at: 2026-12-27T21:56:28Z
-last_checked: 2026-12-29
+last_checked: 2026-12-30
