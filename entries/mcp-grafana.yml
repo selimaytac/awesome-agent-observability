@@ -10,10 +10,10 @@ tags:
 agent_types:
   - devops
 license: Apache-2.0
-stars: 3829
+stars: 3835
 archived: false
-pushed_at: 2026-12-30T06:54:50Z
+pushed_at: 2026-12-31T07:04:26Z
 last_release:
   tag: v2.10.0
   published_at: 2026-12-18T13:53:10Z
-last_checked: 2026-12-30
+last_checked: 2026-12-31

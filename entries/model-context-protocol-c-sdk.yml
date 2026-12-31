@@ -17,8 +17,8 @@ conventions: []
 otel_evidence: https://github.com/modelcontextprotocol/csharp-sdk/blob/main/samples/AspNetCoreMcpServer/README.md
 stars: 4718
 archived: false
-pushed_at: 2026-12-28T23:57:38Z
+pushed_at: 2026-12-31T00:54:48Z
 last_release:
   tag: v2.5.0
   published_at: 2026-12-18T01:12:43Z
-last_checked: 2026-12-30
+last_checked: 2026-12-31

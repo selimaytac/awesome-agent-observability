@@ -15,10 +15,10 @@ conventions:
 otel_evidence: https://docs.agno.com/tracing/overview
 telemetry: external
 telemetry_docs: https://docs.agno.com/tracing/overview
-stars: 43655
+stars: 43663
 archived: false
-pushed_at: 2026-12-30T06:54:48Z
+pushed_at: 2026-12-31T10:57:22Z
 last_release:
-  tag: v3.3.6
-  published_at: 2026-12-23T19:42:54Z
-last_checked: 2026-12-30
+  tag: v3.3.7
+  published_at: 2026-12-31T03:15:20Z
+last_checked: 2026-12-31

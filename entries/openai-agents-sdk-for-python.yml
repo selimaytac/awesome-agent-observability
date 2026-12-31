@@ -10,10 +10,10 @@ languages:
   - python
 telemetry: own
 telemetry_docs: https://openai.github.io/openai-agents-python/tracing/
-stars: 31680
+stars: 31709
 archived: false
-pushed_at: 2026-12-30T10:45:49Z
+pushed_at: 2026-12-31T10:56:13Z
 last_release:
   tag: v0.30.0
   published_at: 2026-12-24T08:30:07Z
-last_checked: 2026-12-30
+last_checked: 2026-12-31

@@ -16,10 +16,10 @@ conventions:
 otel_evidence: https://docs.spring.io/spring-ai/reference/observability/index.html
 telemetry: own
 telemetry_docs: https://docs.spring.io/spring-ai/reference/observability/index.html
-stars: 9811
+stars: 9814
 archived: false
 pushed_at: 2026-12-29T18:33:14Z
 last_release:
   tag: v2.1.1
   published_at: 2026-12-17T22:08:57Z
-last_checked: 2026-12-30
+last_checked: 2026-12-31

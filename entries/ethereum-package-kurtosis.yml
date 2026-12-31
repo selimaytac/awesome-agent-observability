@@ -11,10 +11,10 @@ tags:
 license: MIT
 chains:
   - ethereum
-stars: 490
+stars: 491
 archived: false
-pushed_at: 2026-12-28T03:23:24Z
+pushed_at: 2026-12-30T14:12:57Z
 last_release:
   tag: 6.1.0
   published_at: 2026-04-01T21:26:46Z
-last_checked: 2026-12-30
+last_checked: 2026-12-31
