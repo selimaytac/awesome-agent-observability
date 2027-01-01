@@ -12,8 +12,8 @@ agent_types:
 license: Apache-2.0
 stars: 64
 archived: false
-pushed_at: 2026-12-31T10:54:43Z
+pushed_at: 2027-01-01T11:04:17Z
 last_release:
-  tag: v0.28.0
-  published_at: 2026-12-28T16:06:55Z
-last_checked: 2026-12-31
+  tag: v0.29.0
+  published_at: 2026-12-31T13:22:42Z
+last_checked: 2027-01-01

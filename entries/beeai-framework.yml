@@ -17,10 +17,10 @@ conventions:
 otel_evidence: https://framework.beeai.dev/modules/observability
 telemetry: external
 telemetry_docs: https://framework.beeai.dev/modules/observability
-stars: 3474
+stars: 3475
 archived: false
-pushed_at: 2026-12-31T06:38:54Z
+pushed_at: 2027-01-01T06:28:28Z
 last_release:
   tag: typescript_v0.1.33
   published_at: 2026-12-04T18:19:03Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

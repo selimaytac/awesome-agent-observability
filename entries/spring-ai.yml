@@ -18,8 +18,8 @@ telemetry: own
 telemetry_docs: https://docs.spring.io/spring-ai/reference/observability/index.html
 stars: 9814
 archived: false
-pushed_at: 2026-12-29T18:33:14Z
+pushed_at: 2026-12-31T14:59:19Z
 last_release:
   tag: v2.1.1
   published_at: 2026-12-17T22:08:57Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

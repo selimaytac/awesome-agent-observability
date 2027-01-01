@@ -11,10 +11,10 @@ tags:
 agent_types:
   - coding
 license: MIT
-stars: 6140
+stars: 6148
 archived: false
-pushed_at: 2026-12-30T19:01:56Z
+pushed_at: 2027-01-01T02:01:31Z
 last_release:
   tag: v4.30.0
   published_at: 2026-12-30T11:40:49Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

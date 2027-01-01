@@ -20,10 +20,10 @@ conventions: []
 otel_evidence: https://reth.rs/run/monitoring/
 chains:
   - ethereum
-stars: 5887
+stars: 5886
 archived: false
-pushed_at: 2026-12-31T07:33:32Z
+pushed_at: 2026-12-31T13:50:58Z
 last_release:
   tag: v2.12.1
   published_at: 2026-12-08T11:43:51Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

@@ -17,10 +17,10 @@ otlp:
   - export
 conventions: []
 otel_evidence: https://github.com/grafana/alloy
-stars: 3815
+stars: 3819
 archived: false
-pushed_at: 2026-12-31T09:52:25Z
+pushed_at: 2027-01-01T07:44:06Z
 last_release:
   tag: v1.23.0
   published_at: 2026-12-14T12:23:43Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

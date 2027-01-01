@@ -15,8 +15,8 @@ otlp:
 otel_evidence: https://github.com/GoogleCloudPlatform/opentelemetry-operations-python
 stars: 83
 archived: false
-pushed_at: 2026-12-30T21:08:21Z
+pushed_at: 2026-12-31T16:32:05Z
 last_release:
   tag: v1.15.0
   published_at: 2026-08-19T21:37:42Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

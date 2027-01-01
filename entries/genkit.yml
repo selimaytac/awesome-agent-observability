@@ -15,10 +15,10 @@ otlp:
 otel_evidence: https://genkit.dev/docs/js/observability/advanced-configuration/
 telemetry: otel
 telemetry_docs: https://genkit.dev/docs/js/observability/advanced-configuration/
-stars: 6766
+stars: 6767
 archived: false
-pushed_at: 2026-12-30T09:33:36Z
+pushed_at: 2027-01-01T03:25:22Z
 last_release:
   tag: go/v1.15.0
   published_at: 2026-12-14T16:51:00Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

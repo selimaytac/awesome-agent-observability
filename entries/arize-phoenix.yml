@@ -18,8 +18,8 @@ conventions:
 otel_evidence: https://github.com/Arize-ai/phoenix
 stars: 12901
 archived: false
-pushed_at: 2026-12-31T01:48:00Z
+pushed_at: 2026-12-31T21:16:41Z
 last_release:
   tag: "@arizeai/phoenix-cli@1.29.0"
   published_at: 2026-12-30T23:22:38Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01

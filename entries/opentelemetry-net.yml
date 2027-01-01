@@ -13,10 +13,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/open-telemetry/opentelemetry-dotnet
-stars: 3778
+stars: 3779
 archived: false
 pushed_at: 2026-12-30T12:54:49Z
 last_release:
   tag: core-1.22.0
   published_at: 2026-12-14T10:09:44Z
-last_checked: 2026-12-31
+last_checked: 2027-01-01
