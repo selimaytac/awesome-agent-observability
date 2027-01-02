@@ -11,10 +11,10 @@ languages:
 otlp:
   - export
 otel_evidence: https://github.com/traceloop/hub
-stars: 238
+stars: 239
 archived: false
 pushed_at: 2026-12-22T11:45:51Z
 last_release:
   tag: 0.10.1
   published_at: 2026-07-15T11:46:36Z
-last_checked: 2027-01-01
+last_checked: 2027-01-02

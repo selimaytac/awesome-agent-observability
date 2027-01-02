@@ -16,10 +16,10 @@ otlp:
 otel_evidence: https://docs.cline.bot/more-info/telemetry
 telemetry: otel
 telemetry_docs: https://docs.cline.bot/more-info/telemetry
-stars: 72483
+stars: 72495
 archived: false
 pushed_at: 2026-12-30T21:24:23Z
 last_release:
   tag: v4.1.30
   published_at: 2026-12-16T20:55:44Z
-last_checked: 2027-01-01
+last_checked: 2027-01-02

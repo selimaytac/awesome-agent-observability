@@ -10,10 +10,10 @@ languages:
   - python
 telemetry: own
 telemetry_docs: https://docs.langchain.com/oss/python/langgraph/observability
-stars: 47082
+stars: 47129
 archived: false
-pushed_at: 2027-01-01T06:23:31Z
+pushed_at: 2027-01-01T17:49:00Z
 last_release:
   tag: checkpointpostgres==3.3.1
   published_at: 2026-12-29T05:17:54Z
-last_checked: 2027-01-01
+last_checked: 2027-01-02

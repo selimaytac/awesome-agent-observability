@@ -15,10 +15,10 @@ conventions:
   - genai-semconv
   - openinference
 otel_evidence: https://theagentrouter.ai/docs/capabilities/observability/
-stars: 2588
+stars: 2599
 archived: false
 pushed_at: 2026-12-31T12:02:26Z
 last_release:
   tag: v1.3.0
   published_at: 2026-11-18T18:44:18Z
-last_checked: 2027-01-01
+last_checked: 2027-01-02

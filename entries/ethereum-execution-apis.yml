@@ -12,8 +12,8 @@ license: CC0-1.0
 body: Ethereum
 chains:
   - ethereum
-stars: 1150
+stars: 1151
 archived: false
 pushed_at: 2026-12-31T15:17:27Z
 last_release: null
-last_checked: 2027-01-01
+last_checked: 2027-01-02
